@@ -120,6 +120,7 @@ SEASONAL_TROOP_ORDER = [
     'Elephant Rider',
     'Yeti Undertaker',
     'Totem Thrower',
+    'Frost Yeti',
 ]
 
 BUILDER_TROOPS_ORDER = [
@@ -244,6 +245,7 @@ EQUIPMENT = [
     'Electro Fangs',
     'Revenge Deck',
     'Portal Pendant',
+    'Blizzard Axe',
 ]
 
 HV_BUILDINGS = [
@@ -283,6 +285,7 @@ HV_BUILDINGS = [
     'Spell Tower',
     'Monolith',
     'Multi-Gear Tower',
+    'Sour Elixir Cauldron',
     'Multi-Archer Tower',
     'Ricochet Cannon',
     'Revenge Tower',

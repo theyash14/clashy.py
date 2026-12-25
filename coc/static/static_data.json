@@ -21,6 +21,7 @@
           "build_time": 60,
           "required_townhall": 1,
           "hitpoints": 100,
+          "housing_space": 20,
           "dps": 0
         },
         {
@@ -29,6 +30,7 @@
           "build_time": 300,
           "required_townhall": 2,
           "hitpoints": 150,
+          "housing_space": 30,
           "dps": 0
         },
         {
@@ -37,6 +39,7 @@
           "build_time": 1800,
           "required_townhall": 3,
           "hitpoints": 200,
+          "housing_space": 35,
           "dps": 0
         },
         {
@@ -45,6 +48,7 @@
           "build_time": 7200,
           "required_townhall": 4,
           "hitpoints": 250,
+          "housing_space": 40,
           "dps": 0
         },
         {
@@ -53,6 +57,7 @@
           "build_time": 21600,
           "required_townhall": 5,
           "hitpoints": 300,
+          "housing_space": 45,
           "dps": 0
         },
         {
@@ -61,6 +66,7 @@
           "build_time": 43200,
           "required_townhall": 6,
           "hitpoints": 330,
+          "housing_space": 50,
           "dps": 0
         },
         {
@@ -69,6 +75,7 @@
           "build_time": 172800,
           "required_townhall": 9,
           "hitpoints": 400,
+          "housing_space": 55,
           "dps": 0
         },
         {
@@ -77,6 +84,7 @@
           "build_time": 259200,
           "required_townhall": 10,
           "hitpoints": 500,
+          "housing_space": 60,
           "dps": 0
         },
         {
@@ -85,6 +93,7 @@
           "build_time": 302400,
           "required_townhall": 11,
           "hitpoints": 600,
+          "housing_space": 65,
           "dps": 0
         },
         {
@@ -93,6 +102,7 @@
           "build_time": 345600,
           "required_townhall": 12,
           "hitpoints": 700,
+          "housing_space": 70,
           "dps": 0
         },
         {
@@ -101,6 +111,7 @@
           "build_time": 388800,
           "required_townhall": 13,
           "hitpoints": 800,
+          "housing_space": 75,
           "dps": 0
         },
         {
@@ -109,6 +120,7 @@
           "build_time": 432000,
           "required_townhall": 15,
           "hitpoints": 850,
+          "housing_space": 80,
           "dps": 0
         },
         {
@@ -117,6 +129,7 @@
           "build_time": 604800,
           "required_townhall": 17,
           "hitpoints": 900,
+          "housing_space": 85,
           "dps": 0
         },
         {
@@ -125,6 +138,7 @@
           "build_time": 1123200,
           "required_townhall": 18,
           "hitpoints": 950,
+          "housing_space": 88,
           "dps": 0
         }
       ]
@@ -150,6 +164,10 @@
           "build_time": 0,
           "required_townhall": 0,
           "hitpoints": 400,
+          "stored_resources": {
+            "Gold": 1000,
+            "Elixir": 1000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -211,6 +229,10 @@
           "build_time": 10,
           "required_townhall": 1,
           "hitpoints": 800,
+          "stored_resources": {
+            "Gold": 2500,
+            "Elixir": 2500
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -247,6 +269,10 @@
           "build_time": 1800,
           "required_townhall": 2,
           "hitpoints": 1600,
+          "stored_resources": {
+            "Gold": 10000,
+            "Elixir": 10000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -303,6 +329,10 @@
           "build_time": 10800,
           "required_townhall": 3,
           "hitpoints": 2000,
+          "stored_resources": {
+            "Gold": 50000,
+            "Elixir": 50000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -349,6 +379,10 @@
           "build_time": 21600,
           "required_townhall": 4,
           "hitpoints": 2400,
+          "stored_resources": {
+            "Gold": 100000,
+            "Elixir": 100000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -410,6 +444,10 @@
           "build_time": 43200,
           "required_townhall": 5,
           "hitpoints": 2800,
+          "stored_resources": {
+            "Gold": 300000,
+            "Elixir": 300000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -466,6 +504,11 @@
           "build_time": 64800,
           "required_townhall": 6,
           "hitpoints": 3300,
+          "stored_resources": {
+            "Gold": 500000,
+            "Elixir": 500000,
+            "Dark Elixir": 2500
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -542,6 +585,11 @@
           "build_time": 86400,
           "required_townhall": 7,
           "hitpoints": 3900,
+          "stored_resources": {
+            "Gold": 750000,
+            "Elixir": 750000,
+            "Dark Elixir": 5000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -638,6 +686,11 @@
           "build_time": 172800,
           "required_townhall": 8,
           "hitpoints": 4600,
+          "stored_resources": {
+            "Gold": 1000000,
+            "Elixir": 1000000,
+            "Dark Elixir": 10000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -724,6 +777,11 @@
           "build_time": 259200,
           "required_townhall": 9,
           "hitpoints": 5500,
+          "stored_resources": {
+            "Gold": 1500000,
+            "Elixir": 1500000,
+            "Dark Elixir": 20000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -785,6 +843,11 @@
           "build_time": 432000,
           "required_townhall": 10,
           "hitpoints": 6800,
+          "stored_resources": {
+            "Gold": 2000000,
+            "Elixir": 2000000,
+            "Dark Elixir": 20000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -831,6 +894,11 @@
           "build_time": 518400,
           "required_townhall": 11,
           "hitpoints": 7500,
+          "stored_resources": {
+            "Gold": 2000000,
+            "Elixir": 2000000,
+            "Dark Elixir": 20000
+          },
           "dps": 140,
           "strength_weight": 0,
           "attack_speed": 500,
@@ -879,6 +947,11 @@
           "build_time": 561600,
           "required_townhall": 12,
           "hitpoints": 8200,
+          "stored_resources": {
+            "Gold": 2000000,
+            "Elixir": 2000000,
+            "Dark Elixir": 20000
+          },
           "dps": 220,
           "strength_weight": 0,
           "attack_speed": 128,
@@ -912,6 +985,11 @@
           "build_time": 604800,
           "required_townhall": 13,
           "hitpoints": 8900,
+          "stored_resources": {
+            "Gold": 3000000,
+            "Elixir": 3000000,
+            "Dark Elixir": 30000
+          },
           "dps": 280,
           "strength_weight": 0,
           "attack_speed": 128,
@@ -960,6 +1038,11 @@
           "build_time": 648000,
           "required_townhall": 14,
           "hitpoints": 9600,
+          "stored_resources": {
+            "Gold": 3000000,
+            "Elixir": 3000000,
+            "Dark Elixir": 30000
+          },
           "dps": 300,
           "strength_weight": 0,
           "attack_speed": 128,
@@ -983,6 +1066,11 @@
           "build_time": 734400,
           "required_townhall": 15,
           "hitpoints": 10000,
+          "stored_resources": {
+            "Gold": 4000000,
+            "Elixir": 4000000,
+            "Dark Elixir": 40000
+          },
           "dps": 300,
           "strength_weight": 0,
           "attack_speed": 128,
@@ -1006,6 +1094,11 @@
           "build_time": 820800,
           "required_townhall": 16,
           "hitpoints": 10400,
+          "stored_resources": {
+            "Gold": 4000000,
+            "Elixir": 4000000,
+            "Dark Elixir": 40000
+          },
           "dps": 60,
           "strength_weight": 0,
           "merge_requirement": [
@@ -1067,6 +1160,11 @@
           "build_time": 864000,
           "required_townhall": 17,
           "hitpoints": 10800,
+          "stored_resources": {
+            "Gold": 5000000,
+            "Elixir": 5000000,
+            "Dark Elixir": 50000
+          },
           "dps": 0,
           "strength_weight": 0,
           "unlocks": [
@@ -1098,6 +1196,11 @@
           "build_time": 1123200,
           "required_townhall": 18,
           "hitpoints": 11200,
+          "stored_resources": {
+            "Gold": 5000000,
+            "Elixir": 5000000,
+            "Dark Elixir": 50000
+          },
           "dps": 0,
           "strength_weight": 20000,
           "variants": [
@@ -1199,6 +1302,8 @@
           "build_time": 5,
           "required_townhall": 1,
           "hitpoints": 75,
+          "storage_capacity": 1000,
+          "production_rate": 200.0,
           "dps": 0
         },
         {
@@ -1207,6 +1312,8 @@
           "build_time": 15,
           "required_townhall": 2,
           "hitpoints": 150,
+          "storage_capacity": 2000,
+          "production_rate": 400.0,
           "dps": 0
         },
         {
@@ -1215,6 +1322,8 @@
           "build_time": 60,
           "required_townhall": 2,
           "hitpoints": 300,
+          "storage_capacity": 3000,
+          "production_rate": 600.0,
           "dps": 0
         },
         {
@@ -1223,6 +1332,8 @@
           "build_time": 120,
           "required_townhall": 2,
           "hitpoints": 400,
+          "storage_capacity": 5000,
+          "production_rate": 800.0,
           "dps": 0
         },
         {
@@ -1231,6 +1342,8 @@
           "build_time": 300,
           "required_townhall": 3,
           "hitpoints": 500,
+          "storage_capacity": 10000,
+          "production_rate": 1000.0,
           "dps": 0
         },
         {
@@ -1239,6 +1352,8 @@
           "build_time": 900,
           "required_townhall": 3,
           "hitpoints": 550,
+          "storage_capacity": 20000,
+          "production_rate": 1300.0,
           "dps": 0
         },
         {
@@ -1247,6 +1362,8 @@
           "build_time": 1800,
           "required_townhall": 4,
           "hitpoints": 600,
+          "storage_capacity": 30000,
+          "production_rate": 1600.0,
           "dps": 0
         },
         {
@@ -1255,6 +1372,8 @@
           "build_time": 3600,
           "required_townhall": 4,
           "hitpoints": 660,
+          "storage_capacity": 50000,
+          "production_rate": 1900.0,
           "dps": 0
         },
         {
@@ -1263,6 +1382,8 @@
           "build_time": 5400,
           "required_townhall": 5,
           "hitpoints": 720,
+          "storage_capacity": 75000,
+          "production_rate": 2200.0,
           "dps": 0
         },
         {
@@ -1271,6 +1392,8 @@
           "build_time": 7200,
           "required_townhall": 5,
           "hitpoints": 780,
+          "storage_capacity": 100000,
+          "production_rate": 2800.0,
           "dps": 0
         },
         {
@@ -1279,6 +1402,8 @@
           "build_time": 10800,
           "required_townhall": 7,
           "hitpoints": 860,
+          "storage_capacity": 150000,
+          "production_rate": 3500.0,
           "dps": 0
         },
         {
@@ -1287,6 +1412,8 @@
           "build_time": 14400,
           "required_townhall": 8,
           "hitpoints": 960,
+          "storage_capacity": 200000,
+          "production_rate": 4200.0,
           "dps": 0
         },
         {
@@ -1295,6 +1422,8 @@
           "build_time": 18000,
           "required_townhall": 10,
           "hitpoints": 1080,
+          "storage_capacity": 250000,
+          "production_rate": 4900.0,
           "dps": 0
         },
         {
@@ -1303,6 +1432,8 @@
           "build_time": 21600,
           "required_townhall": 11,
           "hitpoints": 1180,
+          "storage_capacity": 300000,
+          "production_rate": 5600.0,
           "dps": 0
         },
         {
@@ -1311,6 +1442,8 @@
           "build_time": 36000,
           "required_townhall": 12,
           "hitpoints": 1280,
+          "storage_capacity": 350000,
+          "production_rate": 6300.0,
           "dps": 0
         },
         {
@@ -1319,6 +1452,8 @@
           "build_time": 86400,
           "required_townhall": 14,
           "hitpoints": 1350,
+          "storage_capacity": 385000,
+          "production_rate": 7000.0,
           "dps": 0
         },
         {
@@ -1327,6 +1462,8 @@
           "build_time": 172800,
           "required_townhall": 16,
           "hitpoints": 1400,
+          "storage_capacity": 420000,
+          "production_rate": 7560.0,
           "dps": 0
         },
         {
@@ -1335,6 +1472,8 @@
           "build_time": 259200,
           "required_townhall": 18,
           "hitpoints": 1450,
+          "storage_capacity": 455000,
+          "production_rate": 8190.0,
           "dps": 0
         }
       ]
@@ -1360,6 +1499,10 @@
           "build_time": 10,
           "required_townhall": 1,
           "hitpoints": 150,
+          "storage_capacity": 1500,
+          "stored_resources": {
+            "Elixir": 1500
+          },
           "dps": 0
         },
         {
@@ -1368,6 +1511,10 @@
           "build_time": 120,
           "required_townhall": 2,
           "hitpoints": 300,
+          "storage_capacity": 3000,
+          "stored_resources": {
+            "Elixir": 3000
+          },
           "dps": 0
         },
         {
@@ -1376,6 +1523,10 @@
           "build_time": 300,
           "required_townhall": 2,
           "hitpoints": 450,
+          "storage_capacity": 6000,
+          "stored_resources": {
+            "Elixir": 6000
+          },
           "dps": 0
         },
         {
@@ -1384,6 +1535,10 @@
           "build_time": 900,
           "required_townhall": 3,
           "hitpoints": 600,
+          "storage_capacity": 12000,
+          "stored_resources": {
+            "Elixir": 12000
+          },
           "dps": 0
         },
         {
@@ -1392,6 +1547,10 @@
           "build_time": 1800,
           "required_townhall": 3,
           "hitpoints": 800,
+          "storage_capacity": 25000,
+          "stored_resources": {
+            "Elixir": 25000
+          },
           "dps": 0
         },
         {
@@ -1400,6 +1559,10 @@
           "build_time": 3600,
           "required_townhall": 3,
           "hitpoints": 1000,
+          "storage_capacity": 45000,
+          "stored_resources": {
+            "Elixir": 45000
+          },
           "dps": 0
         },
         {
@@ -1408,6 +1571,10 @@
           "build_time": 7200,
           "required_townhall": 4,
           "hitpoints": 1250,
+          "storage_capacity": 100000,
+          "stored_resources": {
+            "Elixir": 100000
+          },
           "dps": 0
         },
         {
@@ -1416,6 +1583,10 @@
           "build_time": 10800,
           "required_townhall": 4,
           "hitpoints": 1500,
+          "storage_capacity": 225000,
+          "stored_resources": {
+            "Elixir": 225000
+          },
           "dps": 0
         },
         {
@@ -1424,6 +1595,10 @@
           "build_time": 14400,
           "required_townhall": 5,
           "hitpoints": 1700,
+          "storage_capacity": 450000,
+          "stored_resources": {
+            "Elixir": 450000
+          },
           "dps": 0
         },
         {
@@ -1432,6 +1607,10 @@
           "build_time": 18000,
           "required_townhall": 6,
           "hitpoints": 1900,
+          "storage_capacity": 850000,
+          "stored_resources": {
+            "Elixir": 850000
+          },
           "dps": 0
         },
         {
@@ -1440,6 +1619,10 @@
           "build_time": 21600,
           "required_townhall": 7,
           "hitpoints": 2100,
+          "storage_capacity": 1750000,
+          "stored_resources": {
+            "Elixir": 1750000
+          },
           "dps": 0
         },
         {
@@ -1448,6 +1631,10 @@
           "build_time": 43200,
           "required_townhall": 11,
           "hitpoints": 2500,
+          "storage_capacity": 2000000,
+          "stored_resources": {
+            "Elixir": 2000000
+          },
           "dps": 0
         },
         {
@@ -1456,6 +1643,10 @@
           "build_time": 64800,
           "required_townhall": 12,
           "hitpoints": 2900,
+          "storage_capacity": 3000000,
+          "stored_resources": {
+            "Elixir": 3000000
+          },
           "dps": 0
         },
         {
@@ -1464,6 +1655,10 @@
           "build_time": 86400,
           "required_townhall": 13,
           "hitpoints": 3300,
+          "storage_capacity": 4000000,
+          "stored_resources": {
+            "Elixir": 4000000
+          },
           "dps": 0
         },
         {
@@ -1472,6 +1667,10 @@
           "build_time": 172800,
           "required_townhall": 14,
           "hitpoints": 3700,
+          "storage_capacity": 4500000,
+          "stored_resources": {
+            "Elixir": 4500000
+          },
           "dps": 0
         },
         {
@@ -1480,6 +1679,10 @@
           "build_time": 259200,
           "required_townhall": 15,
           "hitpoints": 3900,
+          "storage_capacity": 5000000,
+          "stored_resources": {
+            "Elixir": 5000000
+          },
           "dps": 0
         },
         {
@@ -1488,6 +1691,10 @@
           "build_time": 345600,
           "required_townhall": 16,
           "hitpoints": 4050,
+          "storage_capacity": 5500000,
+          "stored_resources": {
+            "Elixir": 5500000
+          },
           "dps": 0
         },
         {
@@ -1496,6 +1703,10 @@
           "build_time": 367200,
           "required_townhall": 17,
           "hitpoints": 4200,
+          "storage_capacity": 6000000,
+          "stored_resources": {
+            "Elixir": 6000000
+          },
           "dps": 0
         },
         {
@@ -1504,6 +1715,10 @@
           "build_time": 648000,
           "required_townhall": 18,
           "hitpoints": 4300,
+          "storage_capacity": 6500000,
+          "stored_resources": {
+            "Elixir": 6500000
+          },
           "dps": 0
         },
         {
@@ -1512,6 +1727,10 @@
           "build_time": 950400,
           "required_townhall": 19,
           "hitpoints": 4400,
+          "storage_capacity": 7000000,
+          "stored_resources": {
+            "Elixir": 7000000
+          },
           "dps": 0
         }
       ]
@@ -1537,6 +1756,8 @@
           "build_time": 5,
           "required_townhall": 1,
           "hitpoints": 75,
+          "storage_capacity": 1000,
+          "production_rate": 200.0,
           "dps": 0
         },
         {
@@ -1545,6 +1766,8 @@
           "build_time": 15,
           "required_townhall": 2,
           "hitpoints": 150,
+          "storage_capacity": 2000,
+          "production_rate": 400.0,
           "dps": 0
         },
         {
@@ -1553,6 +1776,8 @@
           "build_time": 60,
           "required_townhall": 2,
           "hitpoints": 300,
+          "storage_capacity": 3000,
+          "production_rate": 600.0,
           "dps": 0
         },
         {
@@ -1561,6 +1786,8 @@
           "build_time": 120,
           "required_townhall": 2,
           "hitpoints": 400,
+          "storage_capacity": 5000,
+          "production_rate": 800.0,
           "dps": 0
         },
         {
@@ -1569,6 +1796,8 @@
           "build_time": 300,
           "required_townhall": 3,
           "hitpoints": 500,
+          "storage_capacity": 10000,
+          "production_rate": 1000.0,
           "dps": 0
         },
         {
@@ -1577,6 +1806,8 @@
           "build_time": 900,
           "required_townhall": 3,
           "hitpoints": 550,
+          "storage_capacity": 20000,
+          "production_rate": 1300.0,
           "dps": 0
         },
         {
@@ -1585,6 +1816,8 @@
           "build_time": 1800,
           "required_townhall": 4,
           "hitpoints": 600,
+          "storage_capacity": 30000,
+          "production_rate": 1600.0,
           "dps": 0
         },
         {
@@ -1593,6 +1826,8 @@
           "build_time": 3600,
           "required_townhall": 4,
           "hitpoints": 660,
+          "storage_capacity": 50000,
+          "production_rate": 1900.0,
           "dps": 0
         },
         {
@@ -1601,6 +1836,8 @@
           "build_time": 5400,
           "required_townhall": 5,
           "hitpoints": 720,
+          "storage_capacity": 75000,
+          "production_rate": 2200.0,
           "dps": 0
         },
         {
@@ -1609,6 +1846,8 @@
           "build_time": 7200,
           "required_townhall": 5,
           "hitpoints": 780,
+          "storage_capacity": 100000,
+          "production_rate": 2800.0,
           "dps": 0
         },
         {
@@ -1617,6 +1856,8 @@
           "build_time": 10800,
           "required_townhall": 7,
           "hitpoints": 860,
+          "storage_capacity": 150000,
+          "production_rate": 3500.0,
           "dps": 0
         },
         {
@@ -1625,6 +1866,8 @@
           "build_time": 14400,
           "required_townhall": 8,
           "hitpoints": 960,
+          "storage_capacity": 200000,
+          "production_rate": 4200.0,
           "dps": 0
         },
         {
@@ -1633,6 +1876,8 @@
           "build_time": 18000,
           "required_townhall": 10,
           "hitpoints": 1080,
+          "storage_capacity": 250000,
+          "production_rate": 4900.0,
           "dps": 0
         },
         {
@@ -1641,6 +1886,8 @@
           "build_time": 21600,
           "required_townhall": 11,
           "hitpoints": 1180,
+          "storage_capacity": 300000,
+          "production_rate": 5600.0,
           "dps": 0
         },
         {
@@ -1649,6 +1896,8 @@
           "build_time": 36000,
           "required_townhall": 12,
           "hitpoints": 1280,
+          "storage_capacity": 350000,
+          "production_rate": 6300.0,
           "dps": 0
         },
         {
@@ -1657,6 +1906,8 @@
           "build_time": 86400,
           "required_townhall": 14,
           "hitpoints": 1350,
+          "storage_capacity": 385000,
+          "production_rate": 7000.0,
           "dps": 0
         },
         {
@@ -1665,6 +1916,8 @@
           "build_time": 172800,
           "required_townhall": 16,
           "hitpoints": 1400,
+          "storage_capacity": 420000,
+          "production_rate": 7560.0,
           "dps": 0
         },
         {
@@ -1673,6 +1926,8 @@
           "build_time": 259200,
           "required_townhall": 18,
           "hitpoints": 1450,
+          "storage_capacity": 455000,
+          "production_rate": 8190.0,
           "dps": 0
         }
       ]
@@ -1698,6 +1953,10 @@
           "build_time": 10,
           "required_townhall": 1,
           "hitpoints": 150,
+          "storage_capacity": 1500,
+          "stored_resources": {
+            "Gold": 1500
+          },
           "dps": 0
         },
         {
@@ -1706,6 +1965,10 @@
           "build_time": 120,
           "required_townhall": 2,
           "hitpoints": 300,
+          "storage_capacity": 3000,
+          "stored_resources": {
+            "Gold": 3000
+          },
           "dps": 0
         },
         {
@@ -1714,6 +1977,10 @@
           "build_time": 300,
           "required_townhall": 2,
           "hitpoints": 450,
+          "storage_capacity": 6000,
+          "stored_resources": {
+            "Gold": 6000
+          },
           "dps": 0
         },
         {
@@ -1722,6 +1989,10 @@
           "build_time": 900,
           "required_townhall": 3,
           "hitpoints": 600,
+          "storage_capacity": 12000,
+          "stored_resources": {
+            "Gold": 12000
+          },
           "dps": 0
         },
         {
@@ -1730,6 +2001,10 @@
           "build_time": 1800,
           "required_townhall": 3,
           "hitpoints": 800,
+          "storage_capacity": 25000,
+          "stored_resources": {
+            "Gold": 25000
+          },
           "dps": 0
         },
         {
@@ -1738,6 +2013,10 @@
           "build_time": 3600,
           "required_townhall": 3,
           "hitpoints": 1000,
+          "storage_capacity": 45000,
+          "stored_resources": {
+            "Gold": 45000
+          },
           "dps": 0
         },
         {
@@ -1746,6 +2025,10 @@
           "build_time": 7200,
           "required_townhall": 4,
           "hitpoints": 1250,
+          "storage_capacity": 100000,
+          "stored_resources": {
+            "Gold": 100000
+          },
           "dps": 0
         },
         {
@@ -1754,6 +2037,10 @@
           "build_time": 10800,
           "required_townhall": 4,
           "hitpoints": 1500,
+          "storage_capacity": 225000,
+          "stored_resources": {
+            "Gold": 225000
+          },
           "dps": 0
         },
         {
@@ -1762,6 +2049,10 @@
           "build_time": 14400,
           "required_townhall": 5,
           "hitpoints": 1700,
+          "storage_capacity": 450000,
+          "stored_resources": {
+            "Gold": 450000
+          },
           "dps": 0
         },
         {
@@ -1770,6 +2061,10 @@
           "build_time": 18000,
           "required_townhall": 6,
           "hitpoints": 1900,
+          "storage_capacity": 850000,
+          "stored_resources": {
+            "Gold": 850000
+          },
           "dps": 0
         },
         {
@@ -1778,6 +2073,10 @@
           "build_time": 21600,
           "required_townhall": 7,
           "hitpoints": 2100,
+          "storage_capacity": 1750000,
+          "stored_resources": {
+            "Gold": 1750000
+          },
           "dps": 0
         },
         {
@@ -1786,6 +2085,10 @@
           "build_time": 43200,
           "required_townhall": 11,
           "hitpoints": 2500,
+          "storage_capacity": 2000000,
+          "stored_resources": {
+            "Gold": 2000000
+          },
           "dps": 0
         },
         {
@@ -1794,6 +2097,10 @@
           "build_time": 64800,
           "required_townhall": 12,
           "hitpoints": 2900,
+          "storage_capacity": 3000000,
+          "stored_resources": {
+            "Gold": 3000000
+          },
           "dps": 0
         },
         {
@@ -1802,6 +2109,10 @@
           "build_time": 86400,
           "required_townhall": 13,
           "hitpoints": 3300,
+          "storage_capacity": 4000000,
+          "stored_resources": {
+            "Gold": 4000000
+          },
           "dps": 0
         },
         {
@@ -1810,6 +2121,10 @@
           "build_time": 172800,
           "required_townhall": 14,
           "hitpoints": 3700,
+          "storage_capacity": 4500000,
+          "stored_resources": {
+            "Gold": 4500000
+          },
           "dps": 0
         },
         {
@@ -1818,6 +2133,10 @@
           "build_time": 259200,
           "required_townhall": 15,
           "hitpoints": 3900,
+          "storage_capacity": 5000000,
+          "stored_resources": {
+            "Gold": 5000000
+          },
           "dps": 0
         },
         {
@@ -1826,6 +2145,10 @@
           "build_time": 345600,
           "required_townhall": 16,
           "hitpoints": 4050,
+          "storage_capacity": 5500000,
+          "stored_resources": {
+            "Gold": 5500000
+          },
           "dps": 0
         },
         {
@@ -1834,6 +2157,10 @@
           "build_time": 367200,
           "required_townhall": 17,
           "hitpoints": 4200,
+          "storage_capacity": 6000000,
+          "stored_resources": {
+            "Gold": 6000000
+          },
           "dps": 0
         },
         {
@@ -1842,6 +2169,10 @@
           "build_time": 648000,
           "required_townhall": 18,
           "hitpoints": 4300,
+          "storage_capacity": 6500000,
+          "stored_resources": {
+            "Gold": 6500000
+          },
           "dps": 0
         },
         {
@@ -1850,6 +2181,10 @@
           "build_time": 950400,
           "required_townhall": 19,
           "hitpoints": 4400,
+          "storage_capacity": 7000000,
+          "stored_resources": {
+            "Gold": 7000000
+          },
           "dps": 0
         }
       ]
@@ -3925,6 +4260,9 @@
           "build_time": 0,
           "required_townhall": 3,
           "hitpoints": 600,
+          "housing_space": 10,
+          "spell_capacity": 0,
+          "siege_capacity": 0,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 200
@@ -3935,6 +4273,9 @@
           "build_time": 7200,
           "required_townhall": 4,
           "hitpoints": 1200,
+          "housing_space": 15,
+          "spell_capacity": 0,
+          "siege_capacity": 0,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 400
@@ -3945,6 +4286,9 @@
           "build_time": 43200,
           "required_townhall": 6,
           "hitpoints": 1800,
+          "housing_space": 20,
+          "spell_capacity": 0,
+          "siege_capacity": 0,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 600
@@ -3955,6 +4299,9 @@
           "build_time": 86400,
           "required_townhall": 8,
           "hitpoints": 2600,
+          "housing_space": 25,
+          "spell_capacity": 1,
+          "siege_capacity": 0,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 800
@@ -3965,6 +4312,9 @@
           "build_time": 129600,
           "required_townhall": 9,
           "hitpoints": 3000,
+          "housing_space": 30,
+          "spell_capacity": 1,
+          "siege_capacity": 0,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 2000
@@ -3975,6 +4325,9 @@
           "build_time": 172800,
           "required_townhall": 10,
           "hitpoints": 3400,
+          "housing_space": 35,
+          "spell_capacity": 1,
+          "siege_capacity": 1,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 2400
@@ -3985,6 +4338,9 @@
           "build_time": 259200,
           "required_townhall": 11,
           "hitpoints": 4000,
+          "housing_space": 35,
+          "spell_capacity": 2,
+          "siege_capacity": 1,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 4200
@@ -3995,6 +4351,9 @@
           "build_time": 345600,
           "required_townhall": 12,
           "hitpoints": 4400,
+          "housing_space": 40,
+          "spell_capacity": 2,
+          "siege_capacity": 1,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 4800
@@ -4005,6 +4364,9 @@
           "build_time": 518400,
           "required_townhall": 13,
           "hitpoints": 4800,
+          "housing_space": 45,
+          "spell_capacity": 2,
+          "siege_capacity": 1,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 5400
@@ -4015,6 +4377,9 @@
           "build_time": 604800,
           "required_townhall": 14,
           "hitpoints": 5200,
+          "housing_space": 45,
+          "spell_capacity": 3,
+          "siege_capacity": 1,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 6000
@@ -4025,6 +4390,9 @@
           "build_time": 691200,
           "required_townhall": 15,
           "hitpoints": 5400,
+          "housing_space": 50,
+          "spell_capacity": 3,
+          "siege_capacity": 1,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 6600
@@ -4035,6 +4403,9 @@
           "build_time": 777600,
           "required_townhall": 16,
           "hitpoints": 5600,
+          "housing_space": 50,
+          "spell_capacity": 3,
+          "siege_capacity": 2,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 7200
@@ -4045,6 +4416,9 @@
           "build_time": 864000,
           "required_townhall": 17,
           "hitpoints": 5800,
+          "housing_space": 55,
+          "spell_capacity": 3,
+          "siege_capacity": 2,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 7800
@@ -4055,6 +4429,9 @@
           "build_time": 1123200,
           "required_townhall": 18,
           "hitpoints": 6000,
+          "housing_space": 55,
+          "spell_capacity": 4,
+          "siege_capacity": 2,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 8400
@@ -4065,6 +4442,9 @@
           "build_time": 1382400,
           "required_townhall": 19,
           "hitpoints": 6200,
+          "housing_space": 60,
+          "spell_capacity": 4,
+          "siege_capacity": 2,
           "dps": 0,
           "attack_range": 1300,
           "strength_weight": 9000
@@ -4423,6 +4803,7 @@
           "build_time": 21600,
           "required_townhall": 5,
           "hitpoints": 425,
+          "spell_capacity": 2,
           "dps": 0
         },
         {
@@ -4431,6 +4812,7 @@
           "build_time": 43200,
           "required_townhall": 6,
           "hitpoints": 470,
+          "spell_capacity": 4,
           "dps": 0
         },
         {
@@ -4439,6 +4821,7 @@
           "build_time": 86400,
           "required_townhall": 7,
           "hitpoints": 520,
+          "spell_capacity": 6,
           "dps": 0
         },
         {
@@ -4447,6 +4830,7 @@
           "build_time": 172800,
           "required_townhall": 9,
           "hitpoints": 600,
+          "spell_capacity": 8,
           "dps": 0
         },
         {
@@ -4455,6 +4839,7 @@
           "build_time": 259200,
           "required_townhall": 10,
           "hitpoints": 720,
+          "spell_capacity": 10,
           "dps": 0
         },
         {
@@ -4463,6 +4848,7 @@
           "build_time": 432000,
           "required_townhall": 11,
           "hitpoints": 840,
+          "spell_capacity": 10,
           "dps": 0
         },
         {
@@ -4471,6 +4857,7 @@
           "build_time": 604800,
           "required_townhall": 13,
           "hitpoints": 960,
+          "spell_capacity": 10,
           "dps": 0
         },
         {
@@ -4479,6 +4866,7 @@
           "build_time": 691200,
           "required_townhall": 15,
           "hitpoints": 1080,
+          "spell_capacity": 10,
           "dps": 0
         },
         {
@@ -4487,6 +4875,7 @@
           "build_time": 777600,
           "required_townhall": 16,
           "hitpoints": 1150,
+          "spell_capacity": 10,
           "dps": 0
         },
         {
@@ -4495,6 +4884,7 @@
           "build_time": 907200,
           "required_townhall": 17,
           "hitpoints": 1220,
+          "spell_capacity": 10,
           "dps": 0
         }
       ]
@@ -4768,6 +5158,8 @@
           "build_time": 14400,
           "required_townhall": 7,
           "hitpoints": 800,
+          "storage_capacity": 160,
+          "production_rate": 20.0,
           "dps": 0
         },
         {
@@ -4776,6 +5168,8 @@
           "build_time": 21600,
           "required_townhall": 7,
           "hitpoints": 860,
+          "storage_capacity": 300,
+          "production_rate": 30.0,
           "dps": 0
         },
         {
@@ -4784,6 +5178,8 @@
           "build_time": 43200,
           "required_townhall": 7,
           "hitpoints": 920,
+          "storage_capacity": 540,
+          "production_rate": 45.0,
           "dps": 0
         },
         {
@@ -4792,6 +5188,8 @@
           "build_time": 64800,
           "required_townhall": 9,
           "hitpoints": 980,
+          "storage_capacity": 840,
+          "production_rate": 60.0,
           "dps": 0
         },
         {
@@ -4800,6 +5198,8 @@
           "build_time": 86400,
           "required_townhall": 9,
           "hitpoints": 1060,
+          "storage_capacity": 1280,
+          "production_rate": 80.0,
           "dps": 0
         },
         {
@@ -4808,6 +5208,8 @@
           "build_time": 129600,
           "required_townhall": 9,
           "hitpoints": 1160,
+          "storage_capacity": 1800,
+          "production_rate": 100.0,
           "dps": 0
         },
         {
@@ -4816,6 +5218,8 @@
           "build_time": 151200,
           "required_townhall": 10,
           "hitpoints": 1280,
+          "storage_capacity": 2400,
+          "production_rate": 120.0,
           "dps": 0
         },
         {
@@ -4824,6 +5228,8 @@
           "build_time": 172800,
           "required_townhall": 11,
           "hitpoints": 1380,
+          "storage_capacity": 3000,
+          "production_rate": 140.0,
           "dps": 0
         },
         {
@@ -4832,6 +5238,8 @@
           "build_time": 194400,
           "required_townhall": 12,
           "hitpoints": 1480,
+          "storage_capacity": 3600,
+          "production_rate": 160.0,
           "dps": 0
         },
         {
@@ -4840,6 +5248,8 @@
           "build_time": 216000,
           "required_townhall": 14,
           "hitpoints": 1550,
+          "storage_capacity": 4200,
+          "production_rate": 180.0,
           "dps": 0
         },
         {
@@ -4848,6 +5258,8 @@
           "build_time": 432000,
           "required_townhall": 16,
           "hitpoints": 1600,
+          "storage_capacity": 4600,
+          "production_rate": 200.0,
           "dps": 0
         },
         {
@@ -4856,6 +5268,8 @@
           "build_time": 561600,
           "required_townhall": 18,
           "hitpoints": 1650,
+          "storage_capacity": 5060,
+          "production_rate": 220.0,
           "dps": 0
         }
       ]
@@ -4881,6 +5295,10 @@
           "build_time": 28800,
           "required_townhall": 7,
           "hitpoints": 2000,
+          "storage_capacity": 10000,
+          "stored_resources": {
+            "Dark Elixir": 10000
+          },
           "dps": 0
         },
         {
@@ -4889,6 +5307,10 @@
           "build_time": 57600,
           "required_townhall": 7,
           "hitpoints": 2200,
+          "storage_capacity": 17500,
+          "stored_resources": {
+            "Dark Elixir": 17500
+          },
           "dps": 0
         },
         {
@@ -4897,6 +5319,10 @@
           "build_time": 86400,
           "required_townhall": 8,
           "hitpoints": 2400,
+          "storage_capacity": 40000,
+          "stored_resources": {
+            "Dark Elixir": 40000
+          },
           "dps": 0
         },
         {
@@ -4905,6 +5331,10 @@
           "build_time": 129600,
           "required_townhall": 8,
           "hitpoints": 2600,
+          "storage_capacity": 75000,
+          "stored_resources": {
+            "Dark Elixir": 75000
+          },
           "dps": 0
         },
         {
@@ -4913,6 +5343,10 @@
           "build_time": 144000,
           "required_townhall": 9,
           "hitpoints": 2900,
+          "storage_capacity": 140000,
+          "stored_resources": {
+            "Dark Elixir": 140000
+          },
           "dps": 0
         },
         {
@@ -4921,6 +5355,10 @@
           "build_time": 172800,
           "required_townhall": 9,
           "hitpoints": 3200,
+          "storage_capacity": 180000,
+          "stored_resources": {
+            "Dark Elixir": 180000
+          },
           "dps": 0
         },
         {
@@ -4929,6 +5367,10 @@
           "build_time": 216000,
           "required_townhall": 12,
           "hitpoints": 3500,
+          "storage_capacity": 220000,
+          "stored_resources": {
+            "Dark Elixir": 220000
+          },
           "dps": 0
         },
         {
@@ -4937,6 +5379,10 @@
           "build_time": 237600,
           "required_townhall": 13,
           "hitpoints": 3800,
+          "storage_capacity": 280000,
+          "stored_resources": {
+            "Dark Elixir": 280000
+          },
           "dps": 0
         },
         {
@@ -4945,6 +5391,10 @@
           "build_time": 302400,
           "required_townhall": 14,
           "hitpoints": 4100,
+          "storage_capacity": 330000,
+          "stored_resources": {
+            "Dark Elixir": 330000
+          },
           "dps": 0
         },
         {
@@ -4953,6 +5403,10 @@
           "build_time": 324000,
           "required_townhall": 15,
           "hitpoints": 4300,
+          "storage_capacity": 360000,
+          "stored_resources": {
+            "Dark Elixir": 360000
+          },
           "dps": 0
         },
         {
@@ -4961,6 +5415,10 @@
           "build_time": 345600,
           "required_townhall": 16,
           "hitpoints": 4500,
+          "storage_capacity": 390000,
+          "stored_resources": {
+            "Dark Elixir": 390000
+          },
           "dps": 0
         },
         {
@@ -4969,6 +5427,10 @@
           "build_time": 604800,
           "required_townhall": 17,
           "hitpoints": 4700,
+          "storage_capacity": 420000,
+          "stored_resources": {
+            "Dark Elixir": 420000
+          },
           "dps": 0
         },
         {
@@ -4977,6 +5439,10 @@
           "build_time": 864000,
           "required_townhall": 18,
           "hitpoints": 4800,
+          "storage_capacity": 450000,
+          "stored_resources": {
+            "Dark Elixir": 450000
+          },
           "dps": 0
         },
         {
@@ -4985,6 +5451,10 @@
           "build_time": 1123200,
           "required_townhall": 19,
           "hitpoints": 4900,
+          "storage_capacity": 480000,
+          "stored_resources": {
+            "Dark Elixir": 480000
+          },
           "dps": 0
         }
       ]
@@ -5465,6 +5935,7 @@
           "build_time": 21600,
           "required_townhall": 8,
           "hitpoints": 600,
+          "spell_capacity": 1,
           "dps": 0
         },
         {
@@ -5473,6 +5944,7 @@
           "build_time": 43200,
           "required_townhall": 8,
           "hitpoints": 660,
+          "spell_capacity": 1,
           "dps": 0
         },
         {
@@ -5481,6 +5953,7 @@
           "build_time": 172800,
           "required_townhall": 9,
           "hitpoints": 720,
+          "spell_capacity": 1,
           "dps": 0
         },
         {
@@ -5489,6 +5962,7 @@
           "build_time": 259200,
           "required_townhall": 9,
           "hitpoints": 780,
+          "spell_capacity": 1,
           "dps": 0
         },
         {
@@ -5497,6 +5971,7 @@
           "build_time": 432000,
           "required_townhall": 10,
           "hitpoints": 840,
+          "spell_capacity": 1,
           "dps": 0
         },
         {
@@ -5505,6 +5980,7 @@
           "build_time": 518400,
           "required_townhall": 12,
           "hitpoints": 950,
+          "spell_capacity": 1,
           "dps": 0
         },
         {
@@ -5513,6 +5989,7 @@
           "build_time": 604800,
           "required_townhall": 14,
           "hitpoints": 1010,
+          "spell_capacity": 1,
           "dps": 0
         },
         {
@@ -5521,6 +5998,7 @@
           "build_time": 864000,
           "required_townhall": 15,
           "hitpoints": 1070,
+          "spell_capacity": 1,
           "dps": 0
         }
       ]
@@ -5942,6 +6420,10 @@
           "build_time": 0,
           "required_townhall": null,
           "hitpoints": 650,
+          "stored_resources": {
+            "Builder Gold": 50000,
+            "Builder Elixir": 50000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -5987,6 +6469,10 @@
           "build_time": 5,
           "required_townhall": null,
           "hitpoints": 800,
+          "stored_resources": {
+            "Builder Gold": 75000,
+            "Builder Elixir": 75000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6027,6 +6513,10 @@
           "build_time": 3600,
           "required_townhall": null,
           "hitpoints": 975,
+          "stored_resources": {
+            "Builder Gold": 100000,
+            "Builder Elixir": 100000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6097,6 +6587,10 @@
           "build_time": 86400,
           "required_townhall": null,
           "hitpoints": 1150,
+          "stored_resources": {
+            "Builder Gold": 150000,
+            "Builder Elixir": 150000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6152,6 +6646,10 @@
           "build_time": 172800,
           "required_townhall": null,
           "hitpoints": 1350,
+          "stored_resources": {
+            "Builder Gold": 900000,
+            "Builder Elixir": 900000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6202,6 +6700,10 @@
           "build_time": 259200,
           "required_townhall": null,
           "hitpoints": 1600,
+          "stored_resources": {
+            "Builder Gold": 900000,
+            "Builder Elixir": 900000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6282,6 +6784,10 @@
           "build_time": 345600,
           "required_townhall": null,
           "hitpoints": 1850,
+          "stored_resources": {
+            "Builder Gold": 1100000,
+            "Builder Elixir": 1100000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6332,6 +6838,10 @@
           "build_time": 432000,
           "required_townhall": null,
           "hitpoints": 2150,
+          "stored_resources": {
+            "Builder Gold": 1300000,
+            "Builder Elixir": 1300000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6387,6 +6897,10 @@
           "build_time": 518400,
           "required_townhall": null,
           "hitpoints": 2450,
+          "stored_resources": {
+            "Builder Gold": 1500000,
+            "Builder Elixir": 1500000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6432,6 +6946,10 @@
           "build_time": 604800,
           "required_townhall": null,
           "hitpoints": 2750,
+          "stored_resources": {
+            "Builder Gold": 1500000,
+            "Builder Elixir": 1500000
+          },
           "dps": 0,
           "unlocks": [
             {
@@ -6469,6 +6987,8 @@
           "build_time": 600,
           "required_townhall": 1,
           "hitpoints": 300,
+          "storage_capacity": 24000,
+          "production_rate": 1000.0,
           "dps": 0
         },
         {
@@ -6477,6 +6997,8 @@
           "build_time": 1200,
           "required_townhall": 3,
           "hitpoints": 350,
+          "storage_capacity": 28800,
+          "production_rate": 1200.0,
           "dps": 0
         },
         {
@@ -6485,6 +7007,8 @@
           "build_time": 2400,
           "required_townhall": 3,
           "hitpoints": 400,
+          "storage_capacity": 36000,
+          "production_rate": 1500.0,
           "dps": 0
         },
         {
@@ -6493,6 +7017,8 @@
           "build_time": 7200,
           "required_townhall": 4,
           "hitpoints": 460,
+          "storage_capacity": 43200,
+          "production_rate": 1800.0,
           "dps": 0
         },
         {
@@ -6501,6 +7027,8 @@
           "build_time": 21600,
           "required_townhall": 5,
           "hitpoints": 550,
+          "storage_capacity": 50400,
+          "production_rate": 2100.0,
           "dps": 0
         },
         {
@@ -6509,6 +7037,8 @@
           "build_time": 86400,
           "required_townhall": 6,
           "hitpoints": 650,
+          "storage_capacity": 60000,
+          "production_rate": 2500.0,
           "dps": 0
         },
         {
@@ -6517,6 +7047,8 @@
           "build_time": 129600,
           "required_townhall": 7,
           "hitpoints": 750,
+          "storage_capacity": 72000,
+          "production_rate": 3000.0,
           "dps": 0
         },
         {
@@ -6525,6 +7057,8 @@
           "build_time": 172800,
           "required_townhall": 8,
           "hitpoints": 850,
+          "storage_capacity": 84000,
+          "production_rate": 3500.0,
           "dps": 0
         },
         {
@@ -6533,6 +7067,8 @@
           "build_time": 216000,
           "required_townhall": 9,
           "hitpoints": 1000,
+          "storage_capacity": 96000,
+          "production_rate": 4000.0,
           "dps": 0
         },
         {
@@ -6541,6 +7077,8 @@
           "build_time": 259200,
           "required_townhall": 10,
           "hitpoints": 1150,
+          "storage_capacity": 108000,
+          "production_rate": 4500.0,
           "dps": 0
         }
       ]
@@ -6566,6 +7104,10 @@
           "build_time": 1800,
           "required_townhall": 3,
           "hitpoints": 650,
+          "storage_capacity": 70000,
+          "stored_resources": {
+            "Builder Elixir": 70000
+          },
           "dps": 0
         },
         {
@@ -6574,6 +7116,10 @@
           "build_time": 3600,
           "required_townhall": 3,
           "hitpoints": 800,
+          "storage_capacity": 150000,
+          "stored_resources": {
+            "Builder Elixir": 150000
+          },
           "dps": 0
         },
         {
@@ -6582,6 +7128,10 @@
           "build_time": 10800,
           "required_townhall": 3,
           "hitpoints": 975,
+          "storage_capacity": 250000,
+          "stored_resources": {
+            "Builder Elixir": 250000
+          },
           "dps": 0
         },
         {
@@ -6590,6 +7140,10 @@
           "build_time": 21600,
           "required_townhall": 4,
           "hitpoints": 1150,
+          "storage_capacity": 350000,
+          "stored_resources": {
+            "Builder Elixir": 350000
+          },
           "dps": 0
         },
         {
@@ -6598,6 +7152,10 @@
           "build_time": 43200,
           "required_townhall": 5,
           "hitpoints": 1350,
+          "storage_capacity": 600000,
+          "stored_resources": {
+            "Builder Elixir": 600000
+          },
           "dps": 0
         },
         {
@@ -6606,6 +7164,10 @@
           "build_time": 86400,
           "required_townhall": 6,
           "hitpoints": 1600,
+          "storage_capacity": 800000,
+          "stored_resources": {
+            "Builder Elixir": 800000
+          },
           "dps": 0
         },
         {
@@ -6614,6 +7176,10 @@
           "build_time": 172800,
           "required_townhall": 7,
           "hitpoints": 1850,
+          "storage_capacity": 1200000,
+          "stored_resources": {
+            "Builder Elixir": 1200000
+          },
           "dps": 0
         },
         {
@@ -6622,6 +7188,10 @@
           "build_time": 259200,
           "required_townhall": 8,
           "hitpoints": 2150,
+          "storage_capacity": 1600000,
+          "stored_resources": {
+            "Builder Elixir": 1600000
+          },
           "dps": 0
         },
         {
@@ -6630,6 +7200,10 @@
           "build_time": 345600,
           "required_townhall": 9,
           "hitpoints": 2450,
+          "storage_capacity": 2000000,
+          "stored_resources": {
+            "Builder Elixir": 2000000
+          },
           "dps": 0
         },
         {
@@ -6638,6 +7212,10 @@
           "build_time": 432000,
           "required_townhall": 10,
           "hitpoints": 2750,
+          "storage_capacity": 2500000,
+          "stored_resources": {
+            "Builder Elixir": 2500000
+          },
           "dps": 0
         }
       ]
@@ -6663,6 +7241,8 @@
           "build_time": 600,
           "required_townhall": 1,
           "hitpoints": 300,
+          "storage_capacity": 24000,
+          "production_rate": 1000.0,
           "dps": 0
         },
         {
@@ -6671,6 +7251,8 @@
           "build_time": 1200,
           "required_townhall": 3,
           "hitpoints": 350,
+          "storage_capacity": 28800,
+          "production_rate": 1200.0,
           "dps": 0
         },
         {
@@ -6679,6 +7261,8 @@
           "build_time": 2400,
           "required_townhall": 3,
           "hitpoints": 400,
+          "storage_capacity": 36000,
+          "production_rate": 1500.0,
           "dps": 0
         },
         {
@@ -6687,6 +7271,8 @@
           "build_time": 7200,
           "required_townhall": 4,
           "hitpoints": 460,
+          "storage_capacity": 43200,
+          "production_rate": 1800.0,
           "dps": 0
         },
         {
@@ -6695,6 +7281,8 @@
           "build_time": 21600,
           "required_townhall": 5,
           "hitpoints": 550,
+          "storage_capacity": 50400,
+          "production_rate": 2100.0,
           "dps": 0
         },
         {
@@ -6703,6 +7291,8 @@
           "build_time": 86400,
           "required_townhall": 6,
           "hitpoints": 650,
+          "storage_capacity": 60000,
+          "production_rate": 2500.0,
           "dps": 0
         },
         {
@@ -6711,6 +7301,8 @@
           "build_time": 129600,
           "required_townhall": 7,
           "hitpoints": 750,
+          "storage_capacity": 72000,
+          "production_rate": 3000.0,
           "dps": 0
         },
         {
@@ -6719,6 +7311,8 @@
           "build_time": 172800,
           "required_townhall": 8,
           "hitpoints": 850,
+          "storage_capacity": 84000,
+          "production_rate": 3500.0,
           "dps": 0
         },
         {
@@ -6727,6 +7321,8 @@
           "build_time": 216000,
           "required_townhall": 9,
           "hitpoints": 1000,
+          "storage_capacity": 96000,
+          "production_rate": 4000.0,
           "dps": 0
         },
         {
@@ -6735,6 +7331,8 @@
           "build_time": 259200,
           "required_townhall": 10,
           "hitpoints": 1150,
+          "storage_capacity": 108000,
+          "production_rate": 4500.0,
           "dps": 0
         }
       ]
@@ -6760,6 +7358,10 @@
           "build_time": 1800,
           "required_townhall": 3,
           "hitpoints": 650,
+          "storage_capacity": 70000,
+          "stored_resources": {
+            "Builder Gold": 70000
+          },
           "dps": 0
         },
         {
@@ -6768,6 +7370,10 @@
           "build_time": 3600,
           "required_townhall": 3,
           "hitpoints": 800,
+          "storage_capacity": 150000,
+          "stored_resources": {
+            "Builder Gold": 150000
+          },
           "dps": 0
         },
         {
@@ -6776,6 +7382,10 @@
           "build_time": 10800,
           "required_townhall": 3,
           "hitpoints": 975,
+          "storage_capacity": 250000,
+          "stored_resources": {
+            "Builder Gold": 250000
+          },
           "dps": 0
         },
         {
@@ -6784,6 +7394,10 @@
           "build_time": 21600,
           "required_townhall": 4,
           "hitpoints": 1150,
+          "storage_capacity": 350000,
+          "stored_resources": {
+            "Builder Gold": 350000
+          },
           "dps": 0
         },
         {
@@ -6792,6 +7406,10 @@
           "build_time": 43200,
           "required_townhall": 5,
           "hitpoints": 1350,
+          "storage_capacity": 600000,
+          "stored_resources": {
+            "Builder Gold": 600000
+          },
           "dps": 0
         },
         {
@@ -6800,6 +7418,10 @@
           "build_time": 86400,
           "required_townhall": 6,
           "hitpoints": 1600,
+          "storage_capacity": 800000,
+          "stored_resources": {
+            "Builder Gold": 800000
+          },
           "dps": 0
         },
         {
@@ -6808,6 +7430,10 @@
           "build_time": 172800,
           "required_townhall": 7,
           "hitpoints": 1850,
+          "storage_capacity": 1200000,
+          "stored_resources": {
+            "Builder Gold": 1200000
+          },
           "dps": 0
         },
         {
@@ -6816,6 +7442,10 @@
           "build_time": 259200,
           "required_townhall": 8,
           "hitpoints": 2150,
+          "storage_capacity": 1600000,
+          "stored_resources": {
+            "Builder Gold": 1600000
+          },
           "dps": 0
         },
         {
@@ -6824,6 +7454,10 @@
           "build_time": 345600,
           "required_townhall": 9,
           "hitpoints": 2450,
+          "storage_capacity": 2000000,
+          "stored_resources": {
+            "Builder Gold": 2000000
+          },
           "dps": 0
         },
         {
@@ -6832,6 +7466,10 @@
           "build_time": 432000,
           "required_townhall": 10,
           "hitpoints": 2750,
+          "storage_capacity": 2500000,
+          "stored_resources": {
+            "Builder Gold": 2500000
+          },
           "dps": 0
         }
       ]
@@ -6850,6 +7488,8 @@
       "width": 4,
       "hitbox_width": 3,
       "superchargeable": false,
+      "clock_boost_multiplier": 10,
+      "clock_boost_cooldown_seconds": 79200,
       "levels": [
         {
           "level": 1,
@@ -8071,6 +8711,10 @@
       "width": 2,
       "hitbox_width": 1,
       "superchargeable": false,
+      "defending_troops": [
+        4000031,
+        4000032
+      ],
       "levels": [
         {
           "level": 1,
@@ -8855,6 +9499,8 @@
           "build_time": 3600,
           "required_townhall": 3,
           "hitpoints": 300,
+          "storage_capacity": 10,
+          "production_rate": 0.09,
           "dps": 0
         },
         {
@@ -8863,6 +9509,8 @@
           "build_time": 7200,
           "required_townhall": 3,
           "hitpoints": 350,
+          "storage_capacity": 11,
+          "production_rate": 0.1,
           "dps": 0
         },
         {
@@ -8871,6 +9519,8 @@
           "build_time": 21600,
           "required_townhall": 3,
           "hitpoints": 400,
+          "storage_capacity": 12,
+          "production_rate": 0.11,
           "dps": 0
         },
         {
@@ -8879,6 +9529,8 @@
           "build_time": 28800,
           "required_townhall": 4,
           "hitpoints": 460,
+          "storage_capacity": 13,
+          "production_rate": 0.12,
           "dps": 0
         },
         {
@@ -8887,6 +9539,8 @@
           "build_time": 43200,
           "required_townhall": 5,
           "hitpoints": 550,
+          "storage_capacity": 14,
+          "production_rate": 0.13,
           "dps": 0
         },
         {
@@ -8895,6 +9549,8 @@
           "build_time": 86400,
           "required_townhall": 6,
           "hitpoints": 650,
+          "storage_capacity": 15,
+          "production_rate": 0.14,
           "dps": 0
         },
         {
@@ -8903,6 +9559,8 @@
           "build_time": 172800,
           "required_townhall": 7,
           "hitpoints": 750,
+          "storage_capacity": 16,
+          "production_rate": 0.16,
           "dps": 0
         },
         {
@@ -8911,6 +9569,8 @@
           "build_time": 345600,
           "required_townhall": 8,
           "hitpoints": 850,
+          "storage_capacity": 17,
+          "production_rate": 0.18,
           "dps": 0
         },
         {
@@ -8919,6 +9579,8 @@
           "build_time": 518400,
           "required_townhall": 9,
           "hitpoints": 1000,
+          "storage_capacity": 18,
+          "production_rate": 0.2,
           "dps": 0
         },
         {
@@ -8927,6 +9589,8 @@
           "build_time": 691200,
           "required_townhall": 10,
           "hitpoints": 1150,
+          "storage_capacity": 19,
+          "production_rate": 0.21,
           "dps": 0
         }
       ]
@@ -8952,6 +9616,7 @@
           "build_time": 172800,
           "required_townhall": 12,
           "hitpoints": 1000,
+          "siege_capacity": 1,
           "dps": 0
         },
         {
@@ -8960,6 +9625,7 @@
           "build_time": 216000,
           "required_townhall": 12,
           "hitpoints": 1100,
+          "siege_capacity": 2,
           "dps": 0
         },
         {
@@ -8968,6 +9634,7 @@
           "build_time": 237600,
           "required_townhall": 12,
           "hitpoints": 1200,
+          "siege_capacity": 3,
           "dps": 0
         },
         {
@@ -8976,6 +9643,7 @@
           "build_time": 259200,
           "required_townhall": 13,
           "hitpoints": 1300,
+          "siege_capacity": 3,
           "dps": 0
         },
         {
@@ -8984,6 +9652,7 @@
           "build_time": 388800,
           "required_townhall": 13,
           "hitpoints": 1400,
+          "siege_capacity": 3,
           "dps": 0
         },
         {
@@ -8992,6 +9661,7 @@
           "build_time": 410400,
           "required_townhall": 14,
           "hitpoints": 1500,
+          "siege_capacity": 3,
           "dps": 0
         },
         {
@@ -9000,6 +9670,7 @@
           "build_time": 432000,
           "required_townhall": 15,
           "hitpoints": 1600,
+          "siege_capacity": 3,
           "dps": 0
         },
         {
@@ -9008,6 +9679,7 @@
           "build_time": 604800,
           "required_townhall": 16,
           "hitpoints": 1700,
+          "siege_capacity": 3,
           "dps": 0
         },
         {
@@ -9016,6 +9688,7 @@
           "build_time": 907200,
           "required_townhall": 17,
           "hitpoints": 1800,
+          "siege_capacity": 3,
           "dps": 0
         }
       ]
@@ -9254,7 +9927,7 @@
       "village": "home",
       "width": 3,
       "hitbox_width": 2,
-      "superchargeable": true,
+      "superchargeable": false,
       "is_air_targeting": true,
       "is_ground_targeting": true,
       "levels": [
@@ -9340,27 +10013,7 @@
           "attack_speed": 3228,
           "attack_range": 1000,
           "min_range": 300,
-          "strength_weight": 23850,
-          "supercharge": {
-            "upgrade_resource": "Gold",
-            "required_townhall": 18,
-            "levels": [
-              {
-                "level": 1,
-                "build_cost": 14500000,
-                "build_time": 432000,
-                "hitpoints_buff": 0,
-                "dps_buff": 3
-              },
-              {
-                "level": 2,
-                "build_cost": 9500000,
-                "build_time": 604800,
-                "hitpoints_buff": 150,
-                "dps_buff": 0
-              }
-            ]
-          }
+          "strength_weight": 23850
         }
       ]
     },
@@ -9570,6 +10223,14 @@
           "build_time": 864000,
           "required_townhall": 17,
           "hitpoints": 1600,
+          "dps": 0
+        },
+        {
+          "level": 11,
+          "build_cost": 31000000,
+          "build_time": 1339200,
+          "required_townhall": 18,
+          "hitpoints": 1700,
           "dps": 0
         }
       ]
@@ -9876,6 +10537,9 @@
       "width": 4,
       "hitbox_width": 3,
       "superchargeable": false,
+      "defending_troops": [
+        4000107
+      ],
       "levels": [
         {
           "level": 1,
@@ -10211,6 +10875,7 @@
           "build_time": 108000,
           "required_townhall": 6,
           "hitpoints": 550,
+          "health_recovery_percent": 4,
           "dps": 0,
           "strength_weight": 3000
         },
@@ -10220,6 +10885,7 @@
           "build_time": 172800,
           "required_townhall": 6,
           "hitpoints": 650,
+          "health_recovery_percent": 8,
           "dps": 0,
           "strength_weight": 3200
         },
@@ -10229,6 +10895,7 @@
           "build_time": 259200,
           "required_townhall": 7,
           "hitpoints": 750,
+          "health_recovery_percent": 12,
           "dps": 0,
           "strength_weight": 3400
         },
@@ -10238,6 +10905,7 @@
           "build_time": 345600,
           "required_townhall": 8,
           "hitpoints": 850,
+          "health_recovery_percent": 16,
           "dps": 0,
           "strength_weight": 3600
         },
@@ -10247,6 +10915,7 @@
           "build_time": 432000,
           "required_townhall": 9,
           "hitpoints": 1000,
+          "health_recovery_percent": 20,
           "dps": 0,
           "strength_weight": 3800
         },
@@ -10256,8 +10925,36 @@
           "build_time": 518400,
           "required_townhall": 10,
           "hitpoints": 1150,
+          "health_recovery_percent": 24,
           "dps": 0,
           "strength_weight": 4000
+        }
+      ]
+    },
+    {
+      "_id": 1000083,
+      "name": "Sour Elixir Cauldron",
+      "info": "This haunted creation by the strangely behaving Builder transforms your regular Elixir Storages into Sour Elixir. Hopefully this is just temporary.",
+      "TID": {
+        "name": "TID_BUILDING_CLASHOWEEN_BUILDING",
+        "info": "TID_CLASHOWEEN_BUILDING_INFO"
+      },
+      "type": "Resource",
+      "upgrade_resource": "Gold",
+      "village": "home",
+      "width": 3,
+      "hitbox_width": 2,
+      "superchargeable": false,
+      "levels": [
+        {
+          "level": 1,
+          "build_cost": 0,
+          "build_time": 0,
+          "required_townhall": 1,
+          "hitpoints": 1000,
+          "storage_capacity": 2400,
+          "production_rate": 100.0,
+          "dps": 0
         }
       ]
     },
@@ -10620,7 +11317,7 @@
           "build_time": 0,
           "required_townhall": 17,
           "hitpoints": 1000,
-          "dps": 0
+          "attack_range": 0
         }
       ],
       "seasonal_defenses": [
@@ -11664,7 +12361,7 @@
           "build_cost": 0,
           "build_time": 0,
           "required_townhall": 19,
-          "hitpoints": 6200,
+          "hitpoints": 2000,
           "dps": 0
         }
       ]
@@ -11842,7 +12539,7 @@
           "build_time": 1252800,
           "required_townhall": null,
           "hitpoints": 6500,
-          "dps": 270,
+          "dps": 300,
           "attack_speed": 1792,
           "attack_range": 1000,
           "strength_weight": 30000,
@@ -11867,7 +12564,7 @@
           "build_time": 1296000,
           "required_townhall": null,
           "hitpoints": 6700,
-          "dps": 280,
+          "dps": 310,
           "attack_speed": 1792,
           "attack_range": 1000,
           "strength_weight": 31000
@@ -27002,6 +27699,50 @@
       "attack_range": 0,
       "housing_space": 15,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000000,
+            "count": 15
+          },
+          {
+            "troop_id": 4000001,
+            "count": 15
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "SquadSplashCapAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 6
+          },
+          {
+            "level": 3,
+            "ability": "SquadSplashCapAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 5
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27033,47 +27774,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000000,
-            "count": 15
-          },
-          {
-            "troop_id": 4000001,
-            "count": 15
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 6
-          },
-          {
-            "level": 3,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 2,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 5
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000196,
@@ -27094,6 +27795,50 @@
       "attack_range": 0,
       "housing_space": 25,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000003,
+            "count": 3
+          },
+          {
+            "troop_id": 4000006,
+            "count": 5
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "GiantWizardSquadSplashCapAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 5
+          },
+          {
+            "level": 3,
+            "ability": "GiantWizardSquadSplashCapAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 4
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27125,47 +27870,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000003,
-            "count": 3
-          },
-          {
-            "troop_id": 4000006,
-            "count": 5
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 2,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 5
-          },
-          {
-            "level": 3,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 3,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 4
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000197,
@@ -27186,6 +27891,46 @@
       "attack_range": 0,
       "housing_space": 8,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000004,
+            "count": 5
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "SquadInvisibilityAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_INVISIBILITY",
+              "info": "TID_SQUAD_ABILITY_INVISIBILITY_INFO"
+            },
+            "name": "Stealthy Start",
+            "info": "The Squad is invisible for <num> seconds after deployment",
+            "duration_ms": 3000
+          },
+          {
+            "level": 3,
+            "ability": "SquadInvisibilityAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_INVISIBILITY",
+              "info": "TID_SQUAD_ABILITY_INVISIBILITY_INFO"
+            },
+            "name": "Stealthy Start",
+            "info": "The Squad is invisible for <num> seconds after deployment",
+            "duration_ms": 4000
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27217,43 +27962,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000004,
-            "count": 5
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadInvisibilityAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_INVISIBILITY",
-              "info": "TID_SQUAD_ABILITY_INVISIBILITY_INFO"
-            },
-            "duration_ms": 3000
-          },
-          {
-            "level": 3,
-            "ability": "SquadInvisibilityAbility",
-            "ability_level": 2,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_INVISIBILITY",
-              "info": "TID_SQUAD_ABILITY_INVISIBILITY_INFO"
-            },
-            "duration_ms": 4000
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000198,
@@ -27274,6 +27983,46 @@
       "attack_range": 0,
       "housing_space": 12,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000010,
+            "count": 8
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "MinionSquadSplashCapAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 3
+          },
+          {
+            "level": 3,
+            "ability": "MinionSquadSplashCapAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 2
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27305,43 +28054,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000010,
-            "count": 8
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 4,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 3
-          },
-          {
-            "level": 3,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 5,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 2
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000199,
@@ -27362,6 +28075,46 @@
       "attack_range": 0,
       "housing_space": 16,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000005,
+            "count": 4
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "SquadTrapShieldAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
+              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
+            },
+            "name": "Trap Sense",
+            "info": "The Squad takes <num>% less damage from traps",
+            "trap_damage_reduction_percent": 15
+          },
+          {
+            "level": 3,
+            "ability": "SquadTrapShieldAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
+              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
+            },
+            "name": "Trap Sense",
+            "info": "The Squad takes <num>% less damage from traps",
+            "trap_damage_reduction_percent": 20
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27393,43 +28146,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000005,
-            "count": 4
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadTrapShieldAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
-              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
-            },
-            "trap_damage_reduction_percent": 15
-          },
-          {
-            "level": 3,
-            "ability": "SquadTrapShieldAbility",
-            "ability_level": 2,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
-              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
-            },
-            "trap_damage_reduction_percent": 20
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000200,
@@ -27450,6 +28167,50 @@
       "attack_range": 0,
       "housing_space": 55,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000013,
+            "count": 1
+          },
+          {
+            "troop_id": 4000015,
+            "count": 4
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "GolemwitchSquadSplashCapAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 3
+          },
+          {
+            "level": 3,
+            "ability": "GolemwitchSquadSplashCapAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
+              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
+            },
+            "name": "Splash Resistance",
+            "info": "Splash damage affects up to <num> Squad troops per blast",
+            "splash_damage_cap": 2
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27481,47 +28242,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000013,
-            "count": 1
-          },
-          {
-            "troop_id": 4000015,
-            "count": 4
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 4,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 3
-          },
-          {
-            "level": 3,
-            "ability": "SquadSplashCapAbility",
-            "ability_level": 5,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SPLASH_CAP",
-              "info": "TID_SQUAD_ABILITY_SPLASH_CAP_INFO"
-            },
-            "splash_damage_cap": 2
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000201,
@@ -27542,6 +28263,46 @@
       "attack_range": 0,
       "housing_space": 48,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000011,
+            "count": 12
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "HogRiderSquadTrapShieldAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
+              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
+            },
+            "name": "Trap Sense",
+            "info": "The Squad takes <num>% less damage from traps",
+            "trap_damage_reduction_percent": 30
+          },
+          {
+            "level": 3,
+            "ability": "HogRiderSquadTrapShieldAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
+              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
+            },
+            "name": "Trap Sense",
+            "info": "The Squad takes <num>% less damage from traps",
+            "trap_damage_reduction_percent": 40
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27573,43 +28334,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000011,
-            "count": 12
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadTrapShieldAbility",
-            "ability_level": 3,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
-              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
-            },
-            "trap_damage_reduction_percent": 30
-          },
-          {
-            "level": 3,
-            "ability": "SquadTrapShieldAbility",
-            "ability_level": 4,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
-              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
-            },
-            "trap_damage_reduction_percent": 40
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000202,
@@ -27630,6 +28355,46 @@
       "attack_range": 0,
       "housing_space": 48,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000024,
+            "count": 10
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "MinerSquadTrapShieldAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
+              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
+            },
+            "name": "Trap Sense",
+            "info": "The Squad takes <num>% less damage from traps",
+            "trap_damage_reduction_percent": 30
+          },
+          {
+            "level": 3,
+            "ability": "MinerSquadTrapShieldAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
+              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
+            },
+            "name": "Trap Sense",
+            "info": "The Squad takes <num>% less damage from traps",
+            "trap_damage_reduction_percent": 40
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27661,43 +28426,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000024,
-            "count": 10
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadTrapShieldAbility",
-            "ability_level": 3,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
-              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
-            },
-            "trap_damage_reduction_percent": 30
-          },
-          {
-            "level": 3,
-            "ability": "SquadTrapShieldAbility",
-            "ability_level": 4,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_TRAP_SHIELD",
-              "info": "TID_SQUAD_ABILITY_TRAP_SHIELD_INFO"
-            },
-            "trap_damage_reduction_percent": 40
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000203,
@@ -27718,6 +28447,52 @@
       "attack_range": 0,
       "housing_space": 70,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000007,
+            "count": 5
+          },
+          {
+            "troop_id": 4000005,
+            "count": 1
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "SquadDeployShieldAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
+              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
+            },
+            "name": "Shielded Start",
+            "info": "The Squad is invulnerable for <num> seconds after deployment",
+            "damage_reduction_percent": 100,
+            "duration_ms": 2000
+          },
+          {
+            "level": 3,
+            "ability": "SquadDeployShieldAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
+              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
+            },
+            "name": "Shielded Start",
+            "info": "The Squad is invulnerable for <num> seconds after deployment",
+            "damage_reduction_percent": 100,
+            "duration_ms": 3000
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27749,49 +28524,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000007,
-            "count": 5
-          },
-          {
-            "troop_id": 4000005,
-            "count": 1
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadDeployShieldAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
-              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
-            },
-            "damage_reduction_percent": 100,
-            "duration_ms": 2000
-          },
-          {
-            "level": 3,
-            "ability": "SquadDeployShieldAbility",
-            "ability_level": 2,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
-              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
-            },
-            "damage_reduction_percent": 100,
-            "duration_ms": 3000
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000204,
@@ -27812,6 +28545,50 @@
       "attack_range": 0,
       "housing_space": null,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000009,
+            "count": 1
+          },
+          {
+            "troop_id": 4000095,
+            "count": 1
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "SquadSharedTargetAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SHARED_TARGET",
+              "info": "TID_SQUAD_ABILITY_SHARED_TARGET_INFO"
+            },
+            "name": "Focus Attack",
+            "info": "The Squad focuses on one target",
+            "shared_targeting": true
+          },
+          {
+            "level": 3,
+            "ability": "SquadSharedTargetAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_SHARED_TARGET",
+              "info": "TID_SQUAD_ABILITY_SHARED_TARGET_INFO"
+            },
+            "name": "Focus Attack",
+            "info": "The Squad focuses on one target",
+            "shared_targeting": true
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27843,47 +28620,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000009,
-            "count": 1
-          },
-          {
-            "troop_id": 4000095,
-            "count": 1
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadSharedTargetAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SHARED_TARGET",
-              "info": "TID_SQUAD_ABILITY_SHARED_TARGET_INFO"
-            },
-            "shared_targeting": true
-          },
-          {
-            "level": 3,
-            "ability": "SquadSharedTargetAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_SHARED_TARGET",
-              "info": "TID_SQUAD_ABILITY_SHARED_TARGET_INFO"
-            },
-            "shared_targeting": true
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000205,
@@ -27904,6 +28641,52 @@
       "attack_range": 0,
       "housing_space": 85,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000008,
+            "count": 2
+          },
+          {
+            "troop_id": 4000065,
+            "count": 2
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "SquadDeployShieldAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
+              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
+            },
+            "name": "Shielded Start",
+            "info": "The Squad is invulnerable for <num> seconds after deployment",
+            "damage_reduction_percent": 100,
+            "duration_ms": 2000
+          },
+          {
+            "level": 3,
+            "ability": "SquadDeployShieldAbility",
+            "ability_level": 2,
+            "TID": {
+              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
+              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
+            },
+            "name": "Shielded Start",
+            "info": "The Squad is invulnerable for <num> seconds after deployment",
+            "damage_reduction_percent": 100,
+            "duration_ms": 3000
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -27935,49 +28718,7 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000008,
-            "count": 2
-          },
-          {
-            "troop_id": 4000065,
-            "count": 2
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadDeployShieldAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
-              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
-            },
-            "damage_reduction_percent": 100,
-            "duration_ms": 2000
-          },
-          {
-            "level": 3,
-            "ability": "SquadDeployShieldAbility",
-            "ability_level": 2,
-            "TID": {
-              "name": "TID_SQUAD_ABILITY_DEPLOY_SHIELD",
-              "info": "TID_SQUAD_ABILITY_DEPLOY_SHIELD_INFO"
-            },
-            "damage_reduction_percent": 100,
-            "duration_ms": 3000
-          }
-        ]
-      }
+      ]
     },
     {
       "_id": 4000206,
@@ -27998,6 +28739,48 @@
       "attack_range": 0,
       "housing_space": null,
       "village": "home",
+      "squad": {
+        "uses_player_troop_levels": true,
+        "members": [
+          {
+            "troop_id": 4000023,
+            "count": 3
+          }
+        ],
+        "levels": [
+          {
+            "level": 1,
+            "ability": null,
+            "ability_level": null
+          },
+          {
+            "level": 2,
+            "ability": "SquadBabyDragonRageAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_BABY_DRAGON_ABILITY_NAME",
+              "info": "TID_BABY_DRAGON_ABILITY_HELP"
+            },
+            "name": "Tantrum",
+            "info": "Damage is increased by <num>% when separated from other air units",
+            "damage_increase_percent": 100,
+            "attack_speed_increase_percent": 50
+          },
+          {
+            "level": 3,
+            "ability": "SquadBabyDragonRageAbility",
+            "ability_level": 1,
+            "TID": {
+              "name": "TID_BABY_DRAGON_ABILITY_NAME",
+              "info": "TID_BABY_DRAGON_ABILITY_HELP"
+            },
+            "name": "Tantrum",
+            "info": "Damage is increased by <num>% when separated from other air units",
+            "damage_increase_percent": 100,
+            "attack_speed_increase_percent": 50
+          }
+        ]
+      },
       "levels": [
         {
           "level": 1,
@@ -28029,45 +28812,221 @@
           "required_townhall": 19,
           "strength_weight": 2400
         }
-      ],
-      "squad": {
-        "uses_player_troop_levels": true,
-        "members": [
-          {
-            "troop_id": 4000023,
-            "count": 3
-          }
-        ],
-        "levels": [
-          {
-            "level": 1,
-            "ability": null,
-            "ability_level": null
-          },
-          {
-            "level": 2,
-            "ability": "SquadBabyDragonRageAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_BABY_DRAGON_ABILITY_NAME",
-              "info": "TID_BABY_DRAGON_ABILITY_HELP"
-            },
-            "damage_increase_percent": 100,
-            "attack_speed_increase_percent": 50
-          },
-          {
-            "level": 3,
-            "ability": "SquadBabyDragonRageAbility",
-            "ability_level": 1,
-            "TID": {
-              "name": "TID_BABY_DRAGON_ABILITY_NAME",
-              "info": "TID_BABY_DRAGON_ABILITY_HELP"
-            },
-            "damage_increase_percent": 100,
-            "attack_speed_increase_percent": 50
-          }
-        ]
-      }
+      ]
+    },
+    {
+      "_id": 4000208,
+      "name": "Frost Yeti",
+      "info": "Frost Yeti bunks with Ice Golems in the snow-capped peaks until festive lights bloom in villages below.\\n\\nHe hauls a Frostmite-filled fir from the heights to get in on the excitement, and slows down grounded Clashmas grouchers with two powdered knuckles! Frostmites who tumble from the trunk freeze enemies on impact.",
+      "TID": {
+        "name": "TID_CHARACTER_CHRISTMAS_YETI",
+        "info": "TID_CHARACTER_INFO_CHRISTMAS_YETI"
+      },
+      "production_building": "Barracks",
+      "production_building_level": 0,
+      "upgrade_resource": "Elixir",
+      "is_flying": false,
+      "is_air_targeting": false,
+      "is_ground_targeting": true,
+      "movement_speed": 150,
+      "attack_speed": 1792,
+      "attack_range": 80,
+      "housing_space": 26,
+      "village": "home",
+      "warden_weight": 18,
+      "is_seasonal": true,
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 1800,
+          "dps": 95,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 1,
+          "strength_weight": 0
+        },
+        {
+          "level": 2,
+          "hitpoints": 2150,
+          "dps": 110,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 2,
+          "strength_weight": 0
+        },
+        {
+          "level": 3,
+          "hitpoints": 2700,
+          "dps": 125,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 3,
+          "strength_weight": 0
+        },
+        {
+          "level": 4,
+          "hitpoints": 3400,
+          "dps": 150,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 4,
+          "strength_weight": 0
+        },
+        {
+          "level": 5,
+          "hitpoints": 4300,
+          "dps": 170,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 5,
+          "strength_weight": 0
+        },
+        {
+          "level": 6,
+          "hitpoints": 5400,
+          "dps": 190,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 6,
+          "strength_weight": 0
+        },
+        {
+          "level": 7,
+          "hitpoints": 5800,
+          "dps": 205,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 7,
+          "strength_weight": 0
+        },
+        {
+          "level": 8,
+          "hitpoints": 5950,
+          "dps": 210,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 8,
+          "strength_weight": 0
+        },
+        {
+          "level": 9,
+          "hitpoints": 6050,
+          "dps": 220,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 9,
+          "strength_weight": 0
+        },
+        {
+          "level": 10,
+          "hitpoints": 6200,
+          "dps": 225,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 10,
+          "strength_weight": 0
+        },
+        {
+          "level": 11,
+          "hitpoints": 6300,
+          "dps": 230,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 11,
+          "strength_weight": 0
+        },
+        {
+          "level": 12,
+          "hitpoints": 6400,
+          "dps": 235,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 12,
+          "strength_weight": 0
+        },
+        {
+          "level": 13,
+          "hitpoints": 6500,
+          "dps": 240,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 13,
+          "strength_weight": 0
+        },
+        {
+          "level": 14,
+          "hitpoints": 6600,
+          "dps": 245,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 14,
+          "strength_weight": 0
+        },
+        {
+          "level": 15,
+          "hitpoints": 7000,
+          "dps": 265,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 15,
+          "strength_weight": 0
+        },
+        {
+          "level": 16,
+          "hitpoints": 7400,
+          "dps": 280,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 16,
+          "strength_weight": 0
+        },
+        {
+          "level": 17,
+          "hitpoints": 7900,
+          "dps": 305,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 17,
+          "strength_weight": 0
+        },
+        {
+          "level": 18,
+          "hitpoints": 8400,
+          "dps": 330,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 18,
+          "strength_weight": 0
+        },
+        {
+          "level": 19,
+          "hitpoints": 8900,
+          "dps": 355,
+          "upgrade_time": 0,
+          "upgrade_cost": 0,
+          "required_lab_level": null,
+          "required_townhall": 19,
+          "strength_weight": 0
+        }
+      ]
     }
   ],
   "guardians": [
@@ -38163,6 +39122,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Barbarian King",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -38431,6 +39391,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Barbarian King",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -38699,6 +39660,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Archer Queen",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -38967,6 +39929,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Archer Queen",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -39235,6 +40198,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Grand Warden",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -39503,6 +40467,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Grand Warden",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -39771,6 +40736,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Royal Champion",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -40039,6 +41005,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Royal Champion",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -40307,6 +41274,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Barbarian King",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -40575,6 +41543,7 @@
       "production_building_level": 7,
       "rarity": "Common",
       "hero": "Royal Champion",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -40843,6 +41812,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Barbarian King",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -41237,6 +42207,7 @@
       "production_building_level": 3,
       "rarity": "Common",
       "hero": "Barbarian King",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -41505,6 +42476,7 @@
       "production_building_level": 8,
       "rarity": "Common",
       "hero": "Royal Champion",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -41773,6 +42745,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Royal Champion",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -42167,6 +43140,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Barbarian King",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -42561,6 +43535,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Archer Queen",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -42955,6 +43930,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Archer Queen",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -43349,6 +44325,7 @@
       "production_building_level": 2,
       "rarity": "Common",
       "hero": "Archer Queen",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -43617,6 +44594,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Grand Warden",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -44011,6 +44989,7 @@
       "production_building_level": 5,
       "rarity": "Common",
       "hero": "Archer Queen",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -44279,6 +45258,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Grand Warden",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -44673,6 +45653,7 @@
       "production_building_level": 4,
       "rarity": "Common",
       "hero": "Grand Warden",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -44941,6 +45922,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Barbarian King",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -45335,6 +46317,7 @@
       "production_building_level": 6,
       "rarity": "Common",
       "hero": "Grand Warden",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -45603,6 +46586,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Minion Prince",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -45997,6 +46981,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Archer Queen",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -46391,6 +47376,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Royal Champion",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -46785,6 +47771,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Grand Warden",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -47179,6 +48166,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Minion Prince",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -47447,6 +48435,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Minion Prince",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -47715,6 +48704,7 @@
       "production_building_level": 3,
       "rarity": "Common",
       "hero": "Minion Prince",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -47983,6 +48973,7 @@
       "production_building_level": 5,
       "rarity": "Common",
       "hero": "Minion Prince",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -48251,6 +49242,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Archer Queen",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -48645,6 +49637,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Minion Prince",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -49039,6 +50032,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Royal Champion",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -49433,6 +50427,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Barbarian King",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -49827,6 +50822,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Dragon Duke",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -50095,6 +51091,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Dragon Duke",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -50489,6 +51486,7 @@
       "production_building_level": 9,
       "rarity": "Common",
       "hero": "Dragon Duke",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -50757,6 +51755,7 @@
       "production_building_level": 1,
       "rarity": "Common",
       "hero": "Dragon Duke",
+      "is_starter": true,
       "levels": [
         {
           "level": 1,
@@ -51025,6 +52024,7 @@
       "production_building_level": 10,
       "rarity": "Common",
       "hero": "Dragon Duke",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -51293,6 +52293,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Dragon Duke",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -51687,6 +52688,7 @@
       "production_building_level": 1,
       "rarity": "Epic",
       "hero": "Minion Prince",
+      "is_starter": false,
       "levels": [
         {
           "level": 1,
@@ -52060,6 +53062,485 @@
           "required_blacksmith_level": 9,
           "required_townhall": 16,
           "strength_weight": 4700,
+          "upgrade_cost": {
+            "shiny_ore": 0,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        }
+      ]
+    },
+    {
+      "_id": 90000063,
+      "name": "Blizzard Axe",
+      "info": "Summons blizzards that snag troops, damaging and slowing enemies more strongly at their centers",
+      "TID": {
+        "name": "TID_GEAR_TITLE_BLIZZARD_AXE",
+        "info": "TID_GEAR_INFO_BLIZZARD_AXE",
+        "production_building": "TID_SMITHY"
+      },
+      "production_building": "Blacksmith",
+      "production_building_level": 1,
+      "rarity": "Legendary",
+      "hero": "Barbarian King",
+      "is_starter": false,
+      "levels": [
+        {
+          "level": 1,
+          "hitpoints": 150,
+          "dps": 35,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 100,
+          "upgrade_cost": {
+            "shiny_ore": 120,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 2,
+          "hitpoints": 300,
+          "dps": 42,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 200,
+          "upgrade_cost": {
+            "shiny_ore": 240,
+            "glowy_ore": 20,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 3,
+          "hitpoints": 450,
+          "dps": 49,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 300,
+          "upgrade_cost": {
+            "shiny_ore": 400,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 4,
+          "hitpoints": 600,
+          "dps": 56,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 400,
+          "upgrade_cost": {
+            "shiny_ore": 600,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 5,
+          "hitpoints": 750,
+          "dps": 63,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 500,
+          "upgrade_cost": {
+            "shiny_ore": 840,
+            "glowy_ore": 50,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 6,
+          "hitpoints": 900,
+          "dps": 70,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 600,
+          "upgrade_cost": {
+            "shiny_ore": 1120,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 7,
+          "hitpoints": 1050,
+          "dps": 77,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 700,
+          "upgrade_cost": {
+            "shiny_ore": 1440,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 8,
+          "hitpoints": 1200,
+          "dps": 84,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 800,
+          "upgrade_cost": {
+            "shiny_ore": 1800,
+            "glowy_ore": 100,
+            "starry_ore": 10
+          }
+        },
+        {
+          "level": 9,
+          "hitpoints": 1350,
+          "dps": 91,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 900,
+          "upgrade_cost": {
+            "shiny_ore": 1900,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 10,
+          "hitpoints": 1500,
+          "dps": 98,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 1000,
+          "upgrade_cost": {
+            "shiny_ore": 2000,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 11,
+          "hitpoints": 1650,
+          "dps": 105,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 1100,
+          "upgrade_cost": {
+            "shiny_ore": 2100,
+            "glowy_ore": 250,
+            "starry_ore": 15
+          }
+        },
+        {
+          "level": 12,
+          "hitpoints": 1800,
+          "dps": 112,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 1200,
+          "upgrade_cost": {
+            "shiny_ore": 2200,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 13,
+          "hitpoints": 1950,
+          "dps": 119,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 1300,
+          "upgrade_cost": {
+            "shiny_ore": 2300,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 14,
+          "hitpoints": 2100,
+          "dps": 126,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 1400,
+          "upgrade_cost": {
+            "shiny_ore": 2400,
+            "glowy_ore": 450,
+            "starry_ore": 30
+          }
+        },
+        {
+          "level": 15,
+          "hitpoints": 2250,
+          "dps": 133,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 1,
+          "required_townhall": 8,
+          "strength_weight": 1800,
+          "upgrade_cost": {
+            "shiny_ore": 2500,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 16,
+          "hitpoints": 2400,
+          "dps": 140,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 3,
+          "required_townhall": 10,
+          "strength_weight": 1900,
+          "upgrade_cost": {
+            "shiny_ore": 2600,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 17,
+          "hitpoints": 2550,
+          "dps": 147,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 3,
+          "required_townhall": 10,
+          "strength_weight": 2000,
+          "upgrade_cost": {
+            "shiny_ore": 2700,
+            "glowy_ore": 600,
+            "starry_ore": 50
+          }
+        },
+        {
+          "level": 18,
+          "hitpoints": 2700,
+          "dps": 154,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 3,
+          "required_townhall": 10,
+          "strength_weight": 2400,
+          "upgrade_cost": {
+            "shiny_ore": 2800,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 19,
+          "hitpoints": 2850,
+          "dps": 161,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 5,
+          "required_townhall": 12,
+          "strength_weight": 2500,
+          "upgrade_cost": {
+            "shiny_ore": 2900,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 20,
+          "hitpoints": 3000,
+          "dps": 168,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 5,
+          "required_townhall": 12,
+          "strength_weight": 2600,
+          "upgrade_cost": {
+            "shiny_ore": 3000,
+            "glowy_ore": 650,
+            "starry_ore": 90
+          }
+        },
+        {
+          "level": 21,
+          "hitpoints": 3150,
+          "dps": 175,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 5,
+          "required_townhall": 12,
+          "strength_weight": 3000,
+          "upgrade_cost": {
+            "shiny_ore": 3100,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 22,
+          "hitpoints": 3300,
+          "dps": 182,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 7,
+          "required_townhall": 14,
+          "strength_weight": 3100,
+          "upgrade_cost": {
+            "shiny_ore": 3200,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 23,
+          "hitpoints": 3450,
+          "dps": 189,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 7,
+          "required_townhall": 14,
+          "strength_weight": 3200,
+          "upgrade_cost": {
+            "shiny_ore": 3300,
+            "glowy_ore": 700,
+            "starry_ore": 110
+          }
+        },
+        {
+          "level": 24,
+          "hitpoints": 3600,
+          "dps": 196,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 7,
+          "required_townhall": 14,
+          "strength_weight": 3600,
+          "upgrade_cost": {
+            "shiny_ore": 3400,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 25,
+          "hitpoints": 3800,
+          "dps": 205,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 8,
+          "required_townhall": 15,
+          "strength_weight": 3700,
+          "upgrade_cost": {
+            "shiny_ore": 3500,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 26,
+          "hitpoints": 4000,
+          "dps": 215,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 8,
+          "required_townhall": 15,
+          "strength_weight": 3800,
+          "upgrade_cost": {
+            "shiny_ore": 3600,
+            "glowy_ore": 730,
+            "starry_ore": 125
+          }
+        },
+        {
+          "level": 27,
+          "hitpoints": 4200,
+          "dps": 224,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 8,
+          "required_townhall": 15,
+          "strength_weight": 4200,
+          "upgrade_cost": {
+            "shiny_ore": 3700,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 28,
+          "hitpoints": 4400,
+          "dps": 233,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 9,
+          "required_townhall": 16,
+          "strength_weight": 4400,
+          "upgrade_cost": {
+            "shiny_ore": 3800,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 29,
+          "hitpoints": 4600,
+          "dps": 243,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 9,
+          "required_townhall": 16,
+          "strength_weight": 4600,
+          "upgrade_cost": {
+            "shiny_ore": 3900,
+            "glowy_ore": 760,
+            "starry_ore": 135
+          }
+        },
+        {
+          "level": 30,
+          "hitpoints": 4800,
+          "dps": 252,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 9,
+          "required_townhall": 16,
+          "strength_weight": 5100,
+          "upgrade_cost": {
+            "shiny_ore": 4000,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 31,
+          "hitpoints": 5000,
+          "dps": 261,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 11,
+          "required_townhall": 18,
+          "strength_weight": 5300,
+          "upgrade_cost": {
+            "shiny_ore": 4100,
+            "glowy_ore": 0,
+            "starry_ore": 0
+          }
+        },
+        {
+          "level": 32,
+          "hitpoints": 5200,
+          "dps": 271,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 11,
+          "required_townhall": 18,
+          "strength_weight": 5500,
+          "upgrade_cost": {
+            "shiny_ore": 4200,
+            "glowy_ore": 790,
+            "starry_ore": 140
+          }
+        },
+        {
+          "level": 33,
+          "hitpoints": 5400,
+          "dps": 280,
+          "heal_on_activation": 0,
+          "required_blacksmith_level": 11,
+          "required_townhall": 18,
+          "strength_weight": 6000,
           "upgrade_cost": {
             "shiny_ore": 0,
             "glowy_ore": 0,
@@ -53227,6 +54708,34 @@
       "village": "builderBase"
     },
     {
+      "_id": 18000081,
+      "name": "Goblin Chest",
+      "TID": {
+        "name": "TID_DECO_GOBLIN_CHEST"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": false,
+      "max_count": 1,
+      "build_resource": "Gold",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000082,
+      "name": "Goblin Cart",
+      "TID": {
+        "name": "TID_DECO_GOBLIN_CART"
+      },
+      "width": 3,
+      "not_in_shop": true,
+      "pass_reward": false,
+      "max_count": 1,
+      "build_resource": "Gold",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
       "_id": 18000089,
       "name": "Goblin Cellar",
       "TID": {
@@ -53251,6 +54760,76 @@
       "pass_reward": true,
       "max_count": 1,
       "build_resource": "Gold",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000091,
+      "name": "Goblin Barrel",
+      "TID": {
+        "name": "TID_DECO_GOBLIN_BARREL"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": false,
+      "max_count": 1,
+      "build_resource": "Gold",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000092,
+      "name": "League Hammer",
+      "TID": {
+        "name": "TID_DECO_CWL_HAMMER"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": false,
+      "max_count": 1,
+      "build_resource": "League Medals",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000093,
+      "name": "League Shield",
+      "TID": {
+        "name": "TID_DECO_CWL_SHIELD"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": false,
+      "max_count": 1,
+      "build_resource": "League Medals",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000094,
+      "name": "Razer Deco",
+      "TID": {
+        "name": "TID_DECO_RAZER_PROMO"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 4,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000095,
+      "name": "Flexing Barbarian",
+      "TID": {
+        "name": "TID_DECO_FLEXING_BARB"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 4,
+      "build_resource": "Gems",
       "build_cost": 500,
       "village": "home"
     },
@@ -53353,6 +54932,76 @@
       "village": "home"
     },
     {
+      "_id": 18000104,
+      "name": "Crop Crates",
+      "TID": {
+        "name": "TID_DECO_HD_VEG_CRATES"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000105,
+      "name": "Blooming Beetroots",
+      "TID": {
+        "name": "TID_DECO_HD_BEETROOTS"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000106,
+      "name": "Sweet Carrots",
+      "TID": {
+        "name": "TID_DECO_HD_CARROTS"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000107,
+      "name": "Tasty Corn",
+      "TID": {
+        "name": "TID_DECO_HD_CORN"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000108,
+      "name": "Harvest Helper",
+      "TID": {
+        "name": "TID_DECO_HD_SOIL_SACKS"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
       "_id": 18000109,
       "name": "Hog Pen",
       "TID": {
@@ -53362,6 +55011,62 @@
       "not_in_shop": true,
       "pass_reward": true,
       "max_count": 4,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000110,
+      "name": "Scratchy Stack",
+      "TID": {
+        "name": "TID_DECO_HD_HAYSTACK"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000111,
+      "name": "Juicy Tomatoes",
+      "TID": {
+        "name": "TID_DECO_HD_TOMATOES"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000112,
+      "name": "Clumsy Wheelbarrow",
+      "TID": {
+        "name": "TID_DECO_HD_WHEELBARROW"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000113,
+      "name": "Woodcutter’s Pile",
+      "TID": {
+        "name": "TID_DECO_HD_WOOD_PILE"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 5,
       "build_resource": "Gems",
       "build_cost": 500,
       "village": "home"
@@ -53801,6 +55506,20 @@
       "village": "home"
     },
     {
+      "_id": 18000146,
+      "name": "Beach Break",
+      "TID": {
+        "name": "TID_DECO_SC_BEACH_PARASOL"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 1,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
       "_id": 18000147,
       "name": "Brawl's Star",
       "TID": {
@@ -53819,6 +55538,20 @@
       "name": "Gargantuan Gauntlet",
       "TID": {
         "name": "TID_DECO_SC_GAUNTLET"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 1,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000149,
+      "name": "Heroic Chicken",
+      "TID": {
+        "name": "TID_DECO_SC_HAYDAY_CHICKEN"
       },
       "width": 2,
       "not_in_shop": true,
@@ -54599,6 +56332,34 @@
       "village": "home"
     },
     {
+      "_id": 18000205,
+      "name": "Darkness Throne",
+      "TID": {
+        "name": "TID_DECO_DARKNESS_THRONE"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 4,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
+      "_id": 18000206,
+      "name": "Hog Skull",
+      "TID": {
+        "name": "TID_DECO_HOGSKULL"
+      },
+      "width": 2,
+      "not_in_shop": true,
+      "pass_reward": true,
+      "max_count": 4,
+      "build_resource": "Gems",
+      "build_cost": 500,
+      "village": "home"
+    },
+    {
       "_id": 18000207,
       "name": "Builder Bust",
       "TID": {
@@ -55161,6 +56922,279 @@
   ],
   "obstacles": [
     {
+      "_id": 8000000,
+      "name": "Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000001,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Gold",
+      "clear_cost": 20000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000002,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000003,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000004,
+      "name": "Bush",
+      "TID": {
+        "name": "TID_OBSTACLE_BUSH"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 250,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000005,
+      "name": "Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_TREE"
+      },
+      "width": 3,
+      "clear_resource": "Elixir",
+      "clear_cost": 7500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000006,
+      "name": "Trunk",
+      "TID": {
+        "name": "TID_OBSTACLE_TRUNK"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 1000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000007,
+      "name": "Trunk",
+      "TID": {
+        "name": "TID_OBSTACLE_TRUNK"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 1000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000008,
+      "name": "Mushroom",
+      "TID": {
+        "name": "TID_OBSTACLE_MUSHROOM"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 100,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000009,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Elixir",
+      "loot_count": 20,
+      "village": "home"
+    },
+    {
+      "_id": 8000010,
+      "name": "Trunk",
+      "TID": {
+        "name": "TID_OBSTACLE_TRUNK"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 1000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000011,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000012,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000013,
+      "name": "Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_TREE"
+      },
+      "width": 3,
+      "clear_resource": "Elixir",
+      "clear_cost": 10000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000014,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 10000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000015,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Gold",
+      "clear_cost": 20000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000016,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 10000,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000017,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 10000,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000018,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 10000,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000019,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Gold",
+      "clear_cost": 10000,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000020,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Gold",
+      "clear_cost": 10000,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
       "_id": 8000021,
       "name": "2012 Clashmas Tree",
       "TID": {
@@ -55174,6 +57208,84 @@
       "village": "home"
     },
     {
+      "_id": 8000022,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Dark Elixir",
+      "loot_count": 5,
+      "village": "home"
+    },
+    {
+      "_id": 8000023,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Dark Elixir",
+      "loot_count": 1,
+      "village": "home"
+    },
+    {
+      "_id": 8000024,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000025,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000026,
+      "name": "Goblin Camp Fire",
+      "TID": {
+        "name": "TID_CAMP_FIRE_DECO"
+      },
+      "width": 3,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000027,
+      "name": "Goblin Camp Fire",
+      "TID": {
+        "name": "TID_CAMP_FIRE_DECO"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
       "_id": 8000028,
       "name": "2013 Clashmas Tree",
       "TID": {
@@ -55184,6 +57296,32 @@
       "clear_cost": 25000,
       "loot_resource": "Gold",
       "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000029,
+      "name": "Present",
+      "TID": {
+        "name": "TID_OBSTACLE_XMASPRESENT"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Elixir",
+      "loot_count": 1000,
+      "village": "home"
+    },
+    {
+      "_id": 8000030,
+      "name": "Gem Box",
+      "TID": {
+        "name": "TID_BONUS_GEMBOX"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 1000,
+      "loot_resource": "Gems",
+      "loot_count": 25,
       "village": "home"
     },
     {
@@ -55213,6 +57351,45 @@
       "village": "home"
     },
     {
+      "_id": 8000033,
+      "name": "Present",
+      "TID": {
+        "name": "TID_OBSTACLE_XMASPRESENT"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Elixir",
+      "loot_count": 5000,
+      "village": "home"
+    },
+    {
+      "_id": 8000034,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000035,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": null,
+      "loot_count": null,
+      "village": "home"
+    },
+    {
       "_id": 8000036,
       "name": "Halloween Cauldron",
       "TID": {
@@ -55236,6 +57413,19 @@
       "clear_cost": 25000,
       "loot_resource": "Gold",
       "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000038,
+      "name": "Loot Cart",
+      "TID": {
+        "name": "TID_LOOT_CART"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Elixir",
+      "loot_count": 0,
       "village": "home"
     },
     {
@@ -55265,6 +57455,318 @@
       "village": "home"
     },
     {
+      "_id": 8000041,
+      "name": "Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 2000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000042,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 20000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000043,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000044,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000045,
+      "name": "Bush",
+      "TID": {
+        "name": "TID_OBSTACLE_BUSH"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 250,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000046,
+      "name": "Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_TREE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 7500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000047,
+      "name": "Mushroom",
+      "TID": {
+        "name": "TID_OBSTACLE_MUSHROOM"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 100,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000048,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 0,
+      "loot_resource": "Builder Elixir",
+      "loot_count": 20,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000049,
+      "name": "Trunk",
+      "TID": {
+        "name": "TID_OBSTACLE_TRUNK"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 1000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000050,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000051,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000052,
+      "name": "Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_TREE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 10000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000053,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 10000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000054,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 20000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000055,
+      "name": "Old Barbarian Statue",
+      "TID": {
+        "name": "TID_OBSTACLE_OLD_BARBARIAN_STATUE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 200000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000056,
+      "name": "Tree Stump",
+      "TID": {
+        "name": "TID_OBSTACLE_TREE_STUMP"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000057,
+      "name": "Grove",
+      "TID": {
+        "name": "TID_OBSTACLE_LARGE_PINE_TREE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 20000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000058,
+      "name": "Small Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_SMALL_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 2000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000059,
+      "name": "Big Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_BIG_TREE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 10000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000060,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000061,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000062,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 500,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000063,
+      "name": "Tall Grass",
+      "TID": {
+        "name": "TID_GRASS"
+      },
+      "width": 1,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 50,
+      "loot_resource": "Builder Elixir",
+      "loot_count": 0,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000064,
+      "name": "Tall Grass",
+      "TID": {
+        "name": "TID_GRASS"
+      },
+      "width": 1,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 50,
+      "loot_resource": "Builder Elixir",
+      "loot_count": 0,
+      "village": "builderBase"
+    },
+    {
       "_id": 8000065,
       "name": "5th Anniversary Cake",
       "TID": {
@@ -55275,6 +57777,19 @@
       "clear_cost": 25000,
       "loot_resource": "Elixir",
       "loot_count": 75000,
+      "village": "home"
+    },
+    {
+      "_id": 8000066,
+      "name": "Present",
+      "TID": {
+        "name": "TID_OBSTACLE_XMASPRESENT"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Elixir",
+      "loot_count": 5000,
       "village": "home"
     },
     {
@@ -55590,6 +58105,227 @@
       "village": "home"
     },
     {
+      "_id": 8000091,
+      "name": "Root",
+      "TID": {
+        "name": "TID_OBSTACLE_ROOT"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 30000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000092,
+      "name": "Large Root",
+      "TID": {
+        "name": "TID_OBSTACLE_ROOT_LARGE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 80000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000093,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000094,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 15000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000095,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 15000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000096,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 40000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000097,
+      "name": "Small Root",
+      "TID": {
+        "name": "TID_OBSTACLE_ROOT_SMALL"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 15000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000098,
+      "name": "Small Root",
+      "TID": {
+        "name": "TID_OBSTACLE_ROOT_SMALL"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 15000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000099,
+      "name": "Small Root",
+      "TID": {
+        "name": "TID_OBSTACLE_ROOT_SMALL"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 15000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000100,
+      "name": "Root",
+      "TID": {
+        "name": "TID_OBSTACLE_ROOT"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 30000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000101,
+      "name": "Small Root",
+      "TID": {
+        "name": "TID_OBSTACLE_ROOT_SMALL"
+      },
+      "width": 2,
+      "clear_resource": "Builder Elixir",
+      "clear_cost": 20000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000102,
+      "name": "Stone",
+      "TID": {
+        "name": "TID_OBSTACLE_STONE"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 10000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000103,
+      "name": "Pond",
+      "TID": {
+        "name": "TID_OBSTACLE_POND"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 60000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000104,
+      "name": "Pond",
+      "TID": {
+        "name": "TID_OBSTACLE_POND"
+      },
+      "width": 2,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 60000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000105,
+      "name": "Overgrown Pond",
+      "TID": {
+        "name": "TID_OBSTACLE_POND_OVERGROWN"
+      },
+      "width": 3,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 90000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000106,
+      "name": "Large Pond",
+      "TID": {
+        "name": "TID_OBSTACLE_POND_LARGE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 60000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
+      "_id": 8000107,
+      "name": "Large Pond",
+      "TID": {
+        "name": "TID_OBSTACLE_POND_LARGE"
+      },
+      "width": 3,
+      "clear_resource": "Builder Gold",
+      "clear_cost": 60000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "builderBase"
+    },
+    {
       "_id": 8000108,
       "name": "11th Anniversary Cake",
       "TID": {
@@ -55600,6 +58336,19 @@
       "clear_cost": 1100,
       "loot_resource": "Gold",
       "loot_count": 11000,
+      "village": "home"
+    },
+    {
+      "_id": 8000109,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Medal Event Soft Currency",
+      "loot_count": 1,
       "village": "home"
     },
     {
@@ -55629,6 +58378,19 @@
       "village": "home"
     },
     {
+      "_id": 8000112,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Medal Event Soft Currency",
+      "loot_count": 1,
+      "village": "home"
+    },
+    {
       "_id": 8000113,
       "name": "Lucky Letterbox",
       "TID": {
@@ -55639,6 +58401,19 @@
       "clear_cost": 8888,
       "loot_resource": "Elixir",
       "loot_count": 88888,
+      "village": "home"
+    },
+    {
+      "_id": 8000114,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Elixir",
+      "loot_count": 1,
       "village": "home"
     },
     {
@@ -55681,6 +58456,123 @@
       "village": "home"
     },
     {
+      "_id": 8000118,
+      "name": "Deployable area marker",
+      "TID": {
+        "name": "TID_OBSTACLE_DEPLOY_AREA_MARKER"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 1,
+      "loot_resource": "Gold",
+      "loot_count": 1,
+      "village": "home"
+    },
+    {
+      "_id": 8000119,
+      "name": "Foothill",
+      "TID": {
+        "name": "TID_DECO_HILL_3"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000120,
+      "name": "Foothill",
+      "TID": {
+        "name": "TID_DECO_HILL_3"
+      },
+      "width": 2,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000121,
+      "name": "Foothill",
+      "TID": {
+        "name": "TID_DECO_HILL_3"
+      },
+      "width": 3,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000122,
+      "name": "Foothill",
+      "TID": {
+        "name": "TID_DECO_HILL_3"
+      },
+      "width": 3,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000123,
+      "name": "Foothill",
+      "TID": {
+        "name": "TID_DECO_HILL_3"
+      },
+      "width": 4,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000124,
+      "name": "Foothill",
+      "TID": {
+        "name": "TID_DECO_HILL_3"
+      },
+      "width": 4,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000125,
+      "name": "Water",
+      "TID": {
+        "name": "TID_WATER"
+      },
+      "width": 1,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
+      "_id": 8000126,
+      "name": "Foothill",
+      "TID": {
+        "name": "TID_DECO_HILL_3"
+      },
+      "width": 4,
+      "clear_resource": "Elixir",
+      "clear_cost": 2000000,
+      "loot_resource": "Gems",
+      "loot_count": null,
+      "village": "home"
+    },
+    {
       "_id": 8000127,
       "name": "2024 Clashmas Tree",
       "TID": {
@@ -55717,6 +58609,19 @@
       "clear_cost": 41,
       "loot_resource": "Gold",
       "loot_count": 41000,
+      "village": "home"
+    },
+    {
+      "_id": 8000130,
+      "name": "Tombstone",
+      "TID": {
+        "name": "TID_OBSTACLE_TOMBSTONE"
+      },
+      "width": 1,
+      "clear_resource": "Gold",
+      "clear_cost": 0,
+      "loot_resource": "Gold",
+      "loot_count": 1,
       "village": "home"
     },
     {
@@ -55834,6 +58739,19 @@
       "clear_cost": 2026,
       "loot_resource": "Elixir",
       "loot_count": 100000,
+      "village": "home"
+    },
+    {
+      "_id": 8000140,
+      "name": "2026 Clashmas Tree",
+      "TID": {
+        "name": "TID_OBSTACLE_CLASHMAS26"
+      },
+      "width": 2,
+      "clear_resource": "Gold",
+      "clear_cost": 25000,
+      "loot_resource": "Gold",
+      "loot_count": 75000,
       "village": "home"
     }
   ],
@@ -64200,10 +67118,10 @@
           }
         }
       ],
-      "battle_modifier": "Minus Three",
       "ranked_medals": {
         "maximum_per_week": 3300
-      }
+      },
+      "battle_modifier": "Minus Three"
     },
     {
       "_id": 105000035,
@@ -64325,10 +67243,10 @@
           }
         }
       ],
-      "battle_modifier": "Minus Two",
       "ranked_medals": {
         "maximum_per_week": 3500
-      }
+      },
+      "battle_modifier": "Minus Two"
     },
     {
       "_id": 105000036,
@@ -64450,7 +67368,6 @@
           }
         }
       ],
-      "battle_modifier": "Minus One",
       "ranked_medals": {
         "placement_rewards": [
           {
@@ -64474,7 +67391,8 @@
             "medals": 2000
           }
         ]
-      }
+      },
+      "battle_modifier": "Minus One"
     }
   ],
   "star_bonus": [
@@ -65239,66 +68157,67 @@
     {
       "_id": 537386189096351,
       "name": "Book of Fighting",
+      "type": "book",
       "info": "Instantly finish any troop upgrade. Works in both villages!",
       "TID": {
         "name": "TID_BOOSTER_FINISH_TROOP_UPGRADE",
         "info": "TID_BOOSTER_FINISH_TROOP_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "book"
+      "gem_value": 50
     },
     {
       "_id": 890343935493710,
       "name": "Book of Building",
+      "type": "book",
       "info": "Instantly finish any building upgrade. Works in both villages!",
       "TID": {
         "name": "TID_BOOSTER_FINISH_BUILDING_UPGRADE",
         "info": "TID_BOOSTER_FINISH_BUILDING_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "book"
+      "gem_value": 50
     },
     {
       "_id": 753206450208602,
       "name": "Book of Spells",
+      "type": "book",
       "info": "Instantly finish any spell upgrade in Home Village.",
       "TID": {
         "name": "TID_BOOSTER_FINISH_SPELL_UPGRADE",
         "info": "TID_BOOSTER_FINISH_SPELL_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "book"
+      "gem_value": 50
     },
     {
       "_id": 524139281942929,
       "name": "Book of Heroes",
+      "type": "book",
       "info": "Instantly finish a Hero or Pet upgrade. Works in both villages!",
       "TID": {
         "name": "TID_BOOSTER_FINISH_HERO_UPGRADE",
         "info": "TID_BOOSTER_FINISH_HERO_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "book"
+      "gem_value": 50
     },
     {
       "_id": 440405123938110,
       "name": "Book of Everything",
+      "type": "book",
       "info": "Instantly finish any upgrade. Works in both villages!",
       "TID": {
         "name": "TID_BOOSTER_FINISH_ANY_UPGRADE",
         "info": "TID_BOOSTER_FINISH_ANY_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "book"
+      "gem_value": 50
     },
     {
       "_id": 561696033072481,
       "name": "Power Potion",
+      "type": "potion",
       "info": "Boost Troops, Spells, and Siege Machines to their maximum level allowed by your Town Hall for 1h. Works in both Villages!",
       "TID": {
         "name": "TID_BOOSTER_MAX_LEVEL_ARMY",
@@ -65306,12 +68225,12 @@
       },
       "max_inventory": 5,
       "gem_value": 10,
-      "type": "potion",
       "duration": 3600
     },
     {
       "_id": 243284571992699,
       "name": "Resource Potion",
+      "type": "potion",
       "info": "Boost resource collector efficiency for <time> in Home Village.",
       "TID": {
         "name": "TID_BOOSTER_BOOST_RESOURCES",
@@ -65319,97 +68238,97 @@
       },
       "max_inventory": 5,
       "gem_value": 10,
-      "type": "potion",
       "boost_multiplier": 2,
       "duration": 86400
     },
     {
       "_id": 570452040909320,
       "name": "Training Potion",
+      "type": "potion",
       "info": "This energetic Elixir boosts your Army production, increasing efficiency of Barracks, Spell Factories, Workshop and Hero regeneration for <time>. Works in Home Village.",
       "TID": {
         "name": "TID_BOOSTER_BOOST_PRODUCTION",
         "info": "TID_BOOSTER_BOOST_PRODUCTION_INFO"
       },
       "max_inventory": 5,
-      "gem_value": 10,
-      "type": "potion"
+      "gem_value": 10
     },
     {
       "_id": 676037793357332,
       "name": "Rune of Gold",
+      "type": "rune",
       "info": "Completely fill your Gold Storages in Home Village.",
       "TID": {
         "name": "TID_BOOSTER_FILL_GOLD_STORAGE",
         "info": "TID_BOOSTER_FILL_GOLD_STORAGE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "rune"
+      "gem_value": 50
     },
     {
       "_id": 771806884803063,
       "name": "Rune of Elixir",
+      "type": "rune",
       "info": "Completely fill your Elixir Storages in Home Village.",
       "TID": {
         "name": "TID_BOOSTER_FILL_ELIXIR_STORAGE",
         "info": "TID_BOOSTER_FILL_ELIXIR_STORAGE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "rune"
+      "gem_value": 50
     },
     {
       "_id": 305847136545998,
       "name": "Rune of Dark Elixir",
+      "type": "rune",
       "info": "Completely fill your Dark Elixir storages in Home Village.",
       "TID": {
         "name": "TID_BOOSTER_FILL_DARK_ELIXIR_STORAGE",
         "info": "TID_BOOSTER_FILL_DARK_ELIXIR_STORAGE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "rune"
+      "gem_value": 50
     },
     {
       "_id": 827109296898367,
       "name": "Rune of Builder Gold",
+      "type": "rune",
       "info": "Completely fill your Builder Gold Storages in Builder Base.",
       "TID": {
         "name": "TID_BOOSTER_FILL_GOLD2_STORAGE",
         "info": "TID_BOOSTER_FILL_GOLD2_STORAGE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "rune"
+      "gem_value": 50
     },
     {
       "_id": 469261700147929,
       "name": "Rune of Builder Elixir",
+      "type": "rune",
       "info": "Completely fill your Builder Elixir Storages in Builder Base.",
       "TID": {
         "name": "TID_BOOSTER_FILL_ELIXIR2_STORAGE",
         "info": "TID_BOOSTER_FILL_ELIXIR2_STORAGE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 50,
-      "type": "rune"
+      "gem_value": 50
     },
     {
       "_id": 900728545460161,
       "name": "Wall Ring",
+      "type": "other",
       "info": "Instantly upgrade a wall piece. Some higher level walls may require multiple rings to upgrade. Works in both villages!",
       "TID": {
         "name": "TID_BOOSTER_WALL_UPGRADE",
         "info": "TID_BOOSTER_WALL_UPGRADE_INFO"
       },
       "max_inventory": 25,
-      "gem_value": 5,
-      "type": "other"
+      "gem_value": 5
     },
     {
       "_id": 210956642277151,
       "name": "Builder Potion",
+      "type": "potion",
       "info": "Boost Builder work to 10x its regular speed for <time> in Home Village. The Builder's Apprentice will not be affected.",
       "TID": {
         "name": "TID_BOOSTER_BUILDERS",
@@ -65417,61 +68336,61 @@
       },
       "max_inventory": 5,
       "gem_value": 10,
-      "type": "potion",
       "duration": 3600,
       "boost_multiplier": 10
     },
     {
       "_id": 280901775918853,
       "name": "Hammer of Fighting",
+      "type": "hammer",
       "info": "Instantly upgrade any Troop to the next level. Works in both Villages!",
       "TID": {
         "name": "TID_BOOSTER_FREE_TROOP_UPGRADE",
         "info": "TID_BOOSTER_FREE_TROOP_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 100,
-      "type": "hammer"
+      "gem_value": 100
     },
     {
       "_id": 151625849595091,
       "name": "Hammer of Building",
+      "type": "hammer",
       "info": "Instantly upgrade any Building to the next level. Requires a free Builder. Works in both Villages!",
       "TID": {
         "name": "TID_BOOSTER_FREE_BUILDING_UPGRADE",
         "info": "TID_BOOSTER_FREE_BUILDING_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 100,
-      "type": "hammer"
+      "gem_value": 100
     },
     {
       "_id": 742529374013477,
       "name": "Hammer of Spells",
+      "type": "hammer",
       "info": "Instantly upgrade any Spell to the next level in Home Village.",
       "TID": {
         "name": "TID_BOOSTER_FREE_SPELL_UPGRADE",
         "info": "TID_BOOSTER_FREE_SPELL_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 100,
-      "type": "hammer"
+      "gem_value": 100
     },
     {
       "_id": 256984620428090,
       "name": "Hammer of Heroes",
+      "type": "hammer",
       "info": "Instantly upgrade any Hero or Pet to the next level. Works in both Villages!",
       "TID": {
         "name": "TID_BOOSTER_FREE_HERO_UPGRADE",
         "info": "TID_BOOSTER_FREE_HERO_UPGRADE_INFO"
       },
       "max_inventory": 1,
-      "gem_value": 100,
-      "type": "hammer"
+      "gem_value": 100
     },
     {
       "_id": 782756751511908,
       "name": "Clock Tower Potion",
+      "type": "potion",
       "info": "Activate Clock Tower boost for <time>. Works in Builder Base!",
       "TID": {
         "name": "TID_BOOSTER_CLOCKTOWER",
@@ -65479,25 +68398,25 @@
       },
       "max_inventory": 5,
       "gem_value": 10,
-      "type": "potion",
       "duration": 1800,
       "boost_multiplier": 10
     },
     {
       "_id": 635767448980463,
       "name": "Shovel of Obstacles",
+      "type": "other",
       "info": "Strong but fragile, this magical shovel can be used to make a single obstacle permanently movable. Works in both villages!",
       "TID": {
         "name": "TID_BOOSTER_MOVE_OBSTACLE",
         "info": "TID_BOOSTER_SHOVEL_OBSTACLE_INFO"
       },
       "max_inventory": 5,
-      "gem_value": 50,
-      "type": "other"
+      "gem_value": 50
     },
     {
       "_id": 240454282761805,
       "name": "Hero Potion",
+      "type": "potion",
       "info": "Boost all Heroes and Pets to their maximum level allowed by your Town Hall for <time>. Works in both Villages!",
       "TID": {
         "name": "TID_BOOSTER_HERO_POTION",
@@ -65505,12 +68424,12 @@
       },
       "max_inventory": 5,
       "gem_value": 10,
-      "type": "potion",
       "duration": 3600
     },
     {
       "_id": 691966405407290,
       "name": "Research Potion",
+      "type": "potion",
       "info": "Boost Laboratory research to <multiplier>x its regular speed in Home Village for <time>. The Lab Assistant will not be affected.",
       "TID": {
         "name": "TID_BOOSTER_LAB_POTION",
@@ -65518,25 +68437,25 @@
       },
       "max_inventory": 5,
       "gem_value": 10,
-      "type": "potion",
       "duration": 3600,
       "boost_multiplier": 24
     },
     {
       "_id": 131106032702441,
       "name": "Super Potion",
+      "type": "potion",
       "info": "Can Boost a Troop into its Super Troop form for 3 days!",
       "TID": {
         "name": "TID_BOOSTER_SUPER_POTION",
         "info": "TID_BOOSTER_SUPER_POTION_INFO"
       },
       "max_inventory": 5,
-      "gem_value": 10,
-      "type": "potion"
+      "gem_value": 10
     },
     {
       "_id": 495502005765862,
       "name": "Pet Potion",
+      "type": "potion",
       "info": "Boost Pet upgrades to <multiplier>x their regular speed for <time>.",
       "TID": {
         "name": "TID_BOOSTER_PET_POTION",
@@ -65544,21 +68463,20 @@
       },
       "max_inventory": 5,
       "gem_value": 10,
-      "type": "potion",
       "duration": 3600,
       "boost_multiplier": 24
     },
     {
       "_id": 252268797315533,
       "name": "Builder Star Jar",
+      "type": "other",
       "info": "Instantly make your Star Bonus available in Builder Base.",
       "TID": {
         "name": "TID_BOOSTER_STAR_POTION",
         "info": "TID_BOOSTER_STAR_POTION_INFO"
       },
       "max_inventory": 5,
-      "gem_value": 10,
-      "type": "other"
+      "gem_value": 10
     }
   ],
   "magic_snacks": [
@@ -65571,6 +68489,8 @@
         "info": "TID_CONSUMABLE_BOOST_BUILDER_INFO"
       },
       "duration": 3600,
+      "max_inventory": null,
+      "battle_uses": null,
       "boost_multiplier": 2,
       "activation_expiry": 86400
     },
@@ -65583,6 +68503,8 @@
         "info": "TID_CONSUMABLE_BOOST_LAB_INFO"
       },
       "duration": 3600,
+      "max_inventory": null,
+      "battle_uses": null,
       "boost_multiplier": 4,
       "activation_expiry": 86400
     },
@@ -65595,7 +68517,9 @@
         "info": "TID_CONSUMABLE_BOOST_HERO_INFO"
       },
       "duration": 0,
+      "max_inventory": null,
       "battle_uses": 3,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65607,7 +68531,9 @@
         "info": "TID_CONSUMABLE_BOOST_ARMY_INFO"
       },
       "duration": 0,
+      "max_inventory": null,
       "battle_uses": 3,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65619,7 +68545,9 @@
         "info": "TID_CONSUMABLE_INSTANT_TRAINING_INFO"
       },
       "duration": 1200,
+      "max_inventory": null,
       "battle_uses": 10,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65631,6 +68559,9 @@
         "info": "TID_CONSUMABLE_CC_REFILL_INFO"
       },
       "duration": 43200,
+      "max_inventory": null,
+      "battle_uses": null,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65642,7 +68573,9 @@
         "info": "TID_CONSUMABLE_BOOST_LOOT_INFO"
       },
       "duration": 0,
+      "max_inventory": null,
       "battle_uses": 1,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65654,6 +68587,9 @@
         "info": "TID_CONSUMABLE_CC_CRUMBS_INFO"
       },
       "duration": 0,
+      "max_inventory": null,
+      "battle_uses": 3,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65665,7 +68601,9 @@
         "info": "TID_CONSUMABLE_BOOST_LOOT_INFO"
       },
       "duration": 0,
+      "max_inventory": null,
       "battle_uses": 1,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65677,7 +68615,9 @@
         "info": "TID_CONSUMABLE_BOOST_LOOT_INFO"
       },
       "duration": 0,
+      "max_inventory": null,
       "battle_uses": 1,
+      "boost_multiplier": null,
       "activation_expiry": 86400
     },
     {
@@ -65689,8 +68629,10 @@
         "info": "TID_CONSUMABLE_HV_STAR_BONUS_INFO"
       },
       "duration": 0,
-      "activation_expiry": 86400,
-      "max_inventory": 1
+      "max_inventory": 1,
+      "battle_uses": null,
+      "boost_multiplier": null,
+      "activation_expiry": 86400
     }
   ],
   "player_labels": [
