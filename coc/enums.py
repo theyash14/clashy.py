@@ -237,6 +237,7 @@ class SceneryType(ExtendedEnum):
 class EquipmentRarity(ExtendedEnum):
     common = "Common"
     epic = "Epic"
+    legendary = "Legendary"
 
 
 class SkinTier(ExtendedEnum):
